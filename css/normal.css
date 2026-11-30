@@ -21,6 +21,7 @@
 **************************/
 
 html {
+  /* zonder deze regel werken de light-dark() kleuren hieronder niet */
   color-scheme: light dark;
 
   /* kleuren uit mijn mini style guide, eerst licht dan donker */
@@ -48,6 +49,7 @@ img {
 }
 
 body {
+  /* door 30em aan te passen verander ik hoe breed mijn kolom maximaal wordt op een klein scherm */
   max-width: 30em;
   margin: auto;
   padding: 1em;
@@ -108,8 +110,10 @@ main {
 
 main ol {
   display: grid;
+  /* door 15em aan te passen verander ik hoe smal een kaartje mag worden, past hij niet meer dan gaat hij naar de volgende rij */
   grid-template-columns: repeat(auto-fit, minmax(15em, 1fr));
   gap: 3em;
+  /* door 2em aan te passen verander ik hoe ver de kaartjes van de paarse lijn af staan */
   padding-left: 2em;
   border-left: 0.2em solid var(--paars);
 }
@@ -136,6 +140,7 @@ main h3 {
 * MARK: Responsive
 **************************/
 
+/* door 40em aan te passen verander ik vanaf welke schermbreedte mijn kolom 60em breed wordt */
 @media (width > 40em) {
   body {
     max-width: 60em;
