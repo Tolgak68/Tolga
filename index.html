@@ -213,6 +213,16 @@
         <li><a href="https://github.com/Tolgak68">GitHub</a></li>
         <li><a href="mailto:Tolga.kece@hva.nl">Mail</a></li>
       </ul>
+
+      <!-- contactformulier, HTML overgenomen van web3forms.com, wordt later deze sprint verbeterd -->
+      <form action="https://api.web3forms.com/submit" method="POST">
+        <!-- deze code koppelt het formulier aan mijn web3forms account, zo komt de mail bij mij binnen -->
+        <input type="hidden" name="access_key" value="1d96d2ac-0557-4c18-98e1-bff1d57e45a8">
+        <input type="text" name="name" required>
+        <input type="email" name="email" required>
+        <textarea name="message" required></textarea>
+        <button type="submit">Submit Form</button>
+      </form>
     </footer>
   </body>
 </html>
