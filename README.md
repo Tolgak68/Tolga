@@ -40,6 +40,8 @@ De concertpagina van Paradiso vond ik de eerlijkste. Zonder cookies speelt de vi
 
 Dat laatste neem ik mee voor mijn eigen site, want deze sprint moet ik zelf bezoekers informeren over hun data. Ik wil het doen zoals die videomelding, kort uitleggen en pas vragen op het moment dat het ertoe doet.
 
+Ik heb ook een contactformulier aan mijn footer toegevoegd via Web3Forms. Ik maakte een account, zette hun formuliercode in mijn footer en testte hem door mezelf een mail te sturen en die kwam aan. De HTML van Web3Forms is nog niet toegankelijk en nog niet vormgegeven, dus die ga ik later deze sprint verbeteren.
+
 Bronnen zijn de workshop op DLO, [volkskrant.nl](https://www.volkskrant.nl), [paradiso.nl](https://www.paradiso.nl/en) en de [concertpagina van Songhoy Blues](https://www.paradiso.nl/en/program/songhoy-blues/2884193).
 
 ### 25 nov - Site omgebouwd naar mijn vijf takken
