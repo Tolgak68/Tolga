@@ -102,6 +102,58 @@ footer ul {
 }
 
 /**************************
+* MARK: Formulier
+**************************/
+
+form {
+  max-width: 30em;
+}
+
+label {
+  display: grid;
+  gap: 0.25em;
+  margin-block-end: 1em;
+}
+
+/* bij de checkbox staat het vakje naast de tekst in plaats van erboven */
+label:has(input[type="checkbox"]) {
+  display: flex;
+  align-items: baseline;
+  gap: 0.5em;
+}
+
+/* zonder deze regel hebben de hokjes en de knop een ander lettertype dan de rest van mijn site */
+input,
+textarea,
+button {
+  font: inherit;
+}
+
+input,
+textarea {
+  border: 0.1em solid var(--paars);
+}
+
+/* door 10lh aan te passen verander ik hoeveel regels het berichtvak minimaal hoog is, met field-sizing groeit hij mee als je meer typt */
+textarea {
+  field-sizing: content;
+  min-height: 10lh;
+  padding: 1em;
+  caret-color: var(--roze);
+}
+
+fieldset {
+  border: 0.1em solid var(--paars);
+  border-radius: 1em;
+  padding: 1em;
+  margin-block-end: 1em;
+}
+
+legend {
+  font-weight: bold;
+}
+
+/**************************
 * MARK: Main
 **************************/
 
