@@ -42,6 +42,10 @@ Dat laatste neem ik mee voor mijn eigen site, want deze sprint moet ik zelf bezo
 
 Ik heb ook een contactformulier aan mijn footer toegevoegd via Web3Forms. Ik maakte een account, zette hun formuliercode in mijn footer en testte hem door mezelf een mail te sturen en die kwam aan. De HTML van Web3Forms is nog niet toegankelijk en nog niet vormgegeven, dus die ga ik later deze sprint verbeteren.
 
+De check-out
+
+Header, nav, main en footer zijn landmark elementen. Ze markeren de grote gebieden van een pagina en geven er betekenis aan, zodat screenreadergebruikers er direct naartoe kunnen springen. Mijn site gebruikt ze alle vier. Headings, h1 tot en met h6, zijn kopjes in zes niveaus en vormen samen de inhoudsopgave van je pagina. Eén h1 per pagina, h2 voor de delen daaronder, h3 daarbinnen, zonder een niveau over te slaan. De browser controleert dat niet voor je en een heading is navigatie geen opmaak. Op mijn site is mijn titel de h1, elke tak een h2 en elk bolletje een h3. En hoe ik zelf met cookies omga eerlijk is eerlijk ik klikte meestal gewoon op accepteren of op alleen essentieel, zodat ik direct kon doen waarvoor ik op die site was. Weigeren deed ik alleen als dat makkelijk kon. Na deze workshop let ik er wel iets meer op, maar als ik snel op website moet zijn dan ga ik wel snel accepteren nog steeds.
+
 Bronnen zijn de workshop op DLO, [volkskrant.nl](https://www.volkskrant.nl), [paradiso.nl](https://www.paradiso.nl/en) en de [concertpagina van Songhoy Blues](https://www.paradiso.nl/en/program/songhoy-blues/2884193).
 
 ### 25 nov - Site omgebouwd naar mijn vijf takken
