@@ -214,14 +214,46 @@
         <li><a href="mailto:Tolga.kece@hva.nl">Mail</a></li>
       </ul>
 
-      <!-- contactformulier, HTML overgenomen van web3forms.com, wordt later deze sprint verbeterd -->
+      <!-- contactformulier, opgebouwd volgens het practicum formulieren -->
       <form action="https://api.web3forms.com/submit" method="POST">
         <!-- deze code koppelt het formulier aan mijn web3forms account, zo komt de mail bij mij binnen -->
-        <input type="hidden" name="access_key" value="1d96d2ac-0557-4c18-98e1-bff1d57e45a8">
-        <input type="text" name="name" required>
-        <input type="email" name="email" required>
-        <textarea name="message" required></textarea>
-        <button type="submit">Submit Form</button>
+        <input
+          type="hidden"
+          name="access_key"
+          value="1d96d2ac-0557-4c18-98e1-bff1d57e45a8"
+        />
+
+        <!-- fieldset met legend is in een formulier wat section met h2 in de rest van de html is -->
+        <fieldset>
+          <legend>Jouw berichtje</legend>
+
+          <label>
+            Naam
+            <input type="text" name="name" required />
+          </label>
+
+          <label>
+            Email
+            <input type="email" name="email" required />
+          </label>
+
+          <label>
+            Berichtje
+            <textarea name="message" required></textarea>
+          </label>
+        </fieldset>
+
+        <fieldset>
+          <legend>Even checken</legend>
+
+          <label>
+            <input type="checkbox" />
+            Ik weet dat mijn naam, mail en bericht via Web3Forms naar Tolga
+            gaan.
+          </label>
+        </fieldset>
+
+        <button>Versturen</button>
       </form>
     </footer>
   </body>
