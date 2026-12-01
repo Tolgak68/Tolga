@@ -30,6 +30,7 @@ html {
   --blauw: light-dark(#2f45c8, #5b7cff);
   --roze: light-dark(#c2185b, #ff5fa8);
   --paars: light-dark(#6b3fb8, #a77bff);
+  --groen: light-dark(#1b7a3d, #4ade80);
 }
 
 /**************************
@@ -151,6 +152,52 @@ fieldset {
 
 legend {
   font-weight: bold;
+}
+
+/* de laatste regel in een fieldset heeft geen extra ruimte eronder nodig */
+label:last-child {
+  margin-block-end: 0;
+}
+
+input:focus,
+textarea:focus,
+button:focus {
+  outline: 0.2em solid var(--roze);
+  outline-offset: 0.2em;
+}
+
+input:hover,
+textarea:hover {
+  border-color: var(--roze);
+}
+
+/* valid: zodra een hokje goed is ingevuld wordt de rand groen, een fieldset wordt groen als alles erin klopt */
+input:valid,
+textarea:valid,
+fieldset:valid {
+  border-color: var(--groen);
+}
+
+input:valid:focus,
+textarea:valid:focus {
+  outline-color: var(--groen);
+}
+
+button {
+  padding: 0.5em 1.5em;
+  border: none;
+  border-radius: 1em;
+  background: var(--paars);
+  color: var(--achtergrond);
+}
+
+button:hover {
+  background: var(--roze);
+}
+
+/* pas als het hele formulier klopt wordt de knop groen */
+form:valid button {
+  background: var(--groen);
 }
 
 /**************************
