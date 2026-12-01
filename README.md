@@ -28,6 +28,20 @@ Mijn idee is een skill tree, zoals in een game. Ik sta in het midden en daaromhe
 
 ## Learning Log
 
+### 30 nov - Privacy op het web en cookiemeldingen
+
+Bij de workshop onderzocht ik drie cookiemeldingen om te zien hoe goed je als bezoeker geïnformeerd wordt.
+
+De Volkskrant blokkeert de hele site met een popup waar Akkoord groot en geel is en weigeren verstopt zit achter Instellen. Pas als je doorklikt zie je dat je met één klik op Akkoord je surfgedrag deelt met 102 advertentiepartners en 4 mediapartners zoals Google, Meta en TikTok en dat je keuze meteen geldt voor alle sites van DPG Media.
+
+Paradiso doet het netter, een melding met vier schuifjes en drie knoppen waarbij je echt kan weigeren. Maar alleen Alles toestaan is groen en het schuifje Voorkeuren staat al aan voordat je iets gekozen hebt dus ook hier word je richting akkoord geduwd.
+
+De concertpagina van Paradiso vond ik de eerlijkste. Zonder cookies speelt de video niet af en staat er precies op die plek één knop met de uitleg dat je voorkeurscookies nodig hebt om de video te bekijken. Je geeft dus alleen toestemming voor wat je echt wil gebruiken en op het moment dat het nodig is.
+
+Dat laatste neem ik mee voor mijn eigen site, want deze sprint moet ik zelf bezoekers informeren over hun data. Ik wil het doen zoals die videomelding, kort uitleggen en pas vragen op het moment dat het ertoe doet.
+
+Bronnen zijn de workshop op DLO, [volkskrant.nl](https://www.volkskrant.nl), [paradiso.nl](https://www.paradiso.nl/en) en de [concertpagina van Songhoy Blues](https://www.paradiso.nl/en/program/songhoy-blues/2884193).
+
 ### 25 nov - Site omgebouwd naar mijn vijf takken
 
 Vandaag heb ik mijn site omgebouwd van het oude vaardigheden plan naar mijn nieuwe concept. De sectie Testen is weg en er staan nu vijf takken in, Gamen, De gym, Ondernemen, School en Hoe ik denk, elk met kaartjes met echte verhalen over mij. Twee kaartjes zitten op slot, die zijn donker met een stippelrand en hebben geen naam, want dat zijn vragen die ik nog niet kan beantwoorden. Mijn kop is nu ook mijn zin, mijn groei als ontwerper en als persoon, net als in mijn schetsen.
