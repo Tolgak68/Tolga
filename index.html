@@ -209,52 +209,31 @@
     </main>
 
     <footer>
-      <ul>
-        <li><a href="https://github.com/Tolgak68">GitHub</a></li>
-        <li><a href="mailto:Tolga.kece@hva.nl">Mail</a></li>
-      </ul>
-
-      <!-- contactformulier, opgebouwd volgens het practicum formulieren -->
-      <form action="https://api.web3forms.com/submit" method="POST">
-        <!-- deze code koppelt het formulier aan mijn web3forms account, zo komt de mail bij mij binnen -->
-        <input
-          type="hidden"
-          name="access_key"
-          value="1d96d2ac-0557-4c18-98e1-bff1d57e45a8"
-        />
-
-        <!-- fieldset met legend is in een formulier wat section met h2 in de rest van de html is -->
-        <fieldset>
-          <legend>Jouw berichtje</legend>
-
-          <label>
-            Naam
-            <input type="text" name="name" required />
+      <section>
+        <h2>Praat met mij</h2>
+        <p>Stuur me een vraag of een reactie op een bolletje.</p>
+        <!-- contactformulier via web3forms.com, zij sturen het bericht door naar mijn mail -->
+        <form action="https://api.web3forms.com/submit" method="POST">
+          <input
+            type="hidden"
+            name="access_key"
+            value="1d96d2ac-0557-4c18-98e1-bff1d57e45a8"
+          />
+          <label for="naam">Naam</label>
+          <input type="text" name="name" id="naam" required />
+          <label for="email">E-mail</label>
+          <input type="email" name="email" id="email" required />
+          <label for="bericht">Bericht</label>
+          <textarea name="message" id="bericht" required></textarea>
+          <label class="consent">
+            <input type="checkbox" name="consent" required />
+            Ik ga akkoord dat mijn naam en e-mail alleen gebruikt worden om mij
+            te antwoorden.
           </label>
-
-          <label>
-            Email
-            <input type="email" name="email" required />
-          </label>
-
-          <label>
-            Berichtje
-            <textarea name="message" required></textarea>
-          </label>
-        </fieldset>
-
-        <fieldset>
-          <legend>Even checken</legend>
-
-          <label>
-            <input type="checkbox" required />
-            Ik weet dat mijn naam, mail en bericht via Web3Forms naar Tolga
-            gaan.
-          </label>
-        </fieldset>
-
-        <button>Versturen</button>
-      </form>
+          <button type="submit">Verstuur</button>
+        </form>
+        <p>Wil je je gegevens laten verwijderen, mail me dan.</p>
+      </section>
     </footer>
   </body>
 </html>
