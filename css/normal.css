@@ -106,14 +106,15 @@ footer ul {
 * MARK: Formulier
 **************************/
 
+/* grid zet alle velden onder elkaar en maakt ze even breed */
 form {
+  display: grid;
   max-width: 30em;
 }
 
+/* het label staat los van zijn veld dus de ruimte komt erboven en maar een klein beetje eronder */
 label {
-  display: grid;
-  gap: 0.25em;
-  margin-block-end: 1em;
+  margin-block: 1em 0.25em;
 }
 
 /* bij de checkbox staat het vakje naast de tekst in plaats van erboven */
@@ -132,7 +133,9 @@ button {
 
 input,
 textarea {
+  padding: 0.5em;
   border: 0.1em solid var(--paars);
+  border-radius: 0.5em;
 }
 
 /* door 10lh aan te passen verander ik hoeveel regels het berichtvak minimaal hoog is, met field-sizing groeit hij mee als je meer typt */
@@ -141,22 +144,6 @@ textarea {
   min-height: 10lh;
   padding: 1em;
   caret-color: var(--roze);
-}
-
-fieldset {
-  border: 0.1em solid var(--paars);
-  border-radius: 1em;
-  padding: 1em;
-  margin-block-end: 1em;
-}
-
-legend {
-  font-weight: bold;
-}
-
-/* de laatste regel in een fieldset heeft geen extra ruimte eronder nodig */
-label:last-child {
-  margin-block-end: 0;
 }
 
 input:focus,
@@ -171,10 +158,9 @@ textarea:hover {
   border-color: var(--roze);
 }
 
-/* valid: zodra een hokje goed is ingevuld wordt de rand groen, een fieldset wordt groen als alles erin klopt */
+/* valid: zodra een hokje goed is ingevuld wordt de rand groen */
 input:valid,
-textarea:valid,
-fieldset:valid {
+textarea:valid {
   border-color: var(--groen);
 }
 
@@ -189,6 +175,8 @@ button {
   border-radius: 1em;
   background: var(--paars);
   color: var(--achtergrond);
+  justify-self: start;
+  margin-block-start: 1em;
 }
 
 button:hover {
