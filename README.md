@@ -30,6 +30,10 @@ Mijn idee is een skill tree, zoals in een game. Ik sta in het midden en daaromhe
 
 ### 2 dec - Formulieren
 
+De check-out
+
+Een wireflow is een rij schermen van je ontwerp met pijlen ertussen en bij elke pijl staat wat de gebruiker doet. Zo zie je niet alleen hoe een scherm eruitziet maar ook hoe je van het ene naar het andere scherm gaat ook als het misgaat. Bij mijn eigen wireflow zag ik daardoor dat het vergeten vinkje nog geen rode rand heeft en dat je na het versturen op een Engelse pagina van Web3Forms belandt. Dark patterns zijn ontwerpen die je met opzet een kant op duwen die goed is voor het bedrijf en niet voor jou. Drie voorbeelden die ik zelf tegenkwam zijn de Volkskrant waar Akkoord groot en geel is en weigeren verstopt zit achter Instellen, Paradiso waar het schuifje Voorkeuren al aan staat voordat je iets gekozen hebt, en ns.nl waar accepteren één keer Enter is en weigeren minstens zes extra toetsaanslagen kost. Bij een human consent component moet je als ontwerper toestemming vragen op het moment dat het ertoe doet en niet met een popup over de hele site. Je zegt in gewone woorden wat er met de gegevens gebeurt en wie ze krijgt, het vinkje staat niet al aan, nee zeggen is net zo makkelijk als ja zeggen en je vertelt hoe iemand zijn gegevens weer kan laten verwijderen.
+
 Human consent component
 
 Voor het contactformulier op mijn site schetste ik twee ideeën om toestemming te vragen. Mijn idee was een formulier dat pas om toestemming vraagt op het moment dat je echt iets verstuurt in plaats van een popup over de hele site. Bij idee 1 staat onder het berichtvak een vinkje in een stippelkader met de zin dat je naam en e-mail alleen gebruikt worden om je te antwoorden. Daaronder staat de knop Verstuur en een regel dat je me kan mailen als je je gegevens wilt laten verwijderen. Idee 1 schetste ik op mobiel, tablet en desktop. Op desktop staat de kop links en het formulier rechts.
