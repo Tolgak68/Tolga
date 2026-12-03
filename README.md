@@ -28,6 +28,28 @@ Mijn idee is een skill tree, zoals in een game. Ik sta in het midden en daaromhe
 
 ## Learning Log
 
+### 2 dec - Formulieren
+
+Zonder muis op ns.nl
+
+Ik plande op ns.nl een reis van Amsterdam naar Maastricht, vertrek om 12:00 met minimaal 10 minuten overstaptijd. Eerst alleen met het toetsenbord en daarna met VoiceOver. Het lukte allebei maar het kostte veel meer tijd en zoekwerk dan met de muis.
+
+Met alleen het toetsenbord liep ik als eerste vast op de cookiemelding. Met Tab kwam ik bij Accepteren en Instellingen. Accepteren was één keer Enter maar om te weigeren moest ik naar Instellingen door een hele lijst met vinkjes tabben en op Opslaan drukken. Dat waren minstens zes extra toetsaanslagen. Het is hetzelfde trucje als bij de Volkskrant weigeren kost meer moeite dan accepteren en zonder muis voel je dat verschil nog harder. Bij datum en tijd raakte ik de focus even kwijt, want om de knop Opties zag ik geen duidelijk randje. Toen ik Meer opties met Enter openklapte sprong de focus soms terug naar boven in plaats van het menu in. Met Spatie en de pijltjes lukte het uiteindelijk om minimaal 10 minuten overstaptijd te kiezen. Wat wel heel goed ging waren de stations. Na het typen koos ik met pijltje omlaag het juiste station en bevestigde ik met Enter. De focusranden in het hoofdformulier zijn ook goed zichtbaar, zolang je niet in de extra opties zit.
+
+Met VoiceOver lukte het ook maar zonder te spieken was ik bij de datumkiezer en de overstaptijd bijna afgehaakt. Zodra de pagina laadde las VoiceOver alles voor ook alle meldingen over werkzaamheden bovenaan en moest ik steeds op Ctrl drukken om hem stil te krijgen. Sommige knoppen heetten alleen knop, zonder naam en bij een groep wist ik niet of ik erin moest. De kalender bestaat uit tientallen losse dagen waar je één voor één doorheen moet als je de juiste sneltoets niet weet. De rotor was mijn redding. In plaats van veertig keer op Tab te drukken opende ik met VO + U de lijst met formuliervelden en sprong ik meteen naar Van en Naar. Die velden hebben ook goede namen VoiceOver zei precies Vertrekstation en Aankomststation.
+
+Wat me het meest opviel is hoe irritant het is als een knop geen naam heeft of als je focus verdwijnt in een uitklapmenu. Bij mijn eigen contactformulier ga ik met VoiceOver checken of elk veld zijn label voorleest en of de melding bij mijn checkbox echt wordt voorgelezen.
+
+Mijn spiekbrief
+
+Met alleen het toetsenbord gebruikte ik Tab om naar het volgende ding op de pagina te gaan en Shift + Tab om terug te gaan. Met Enter klik ik op een link of knop. Met Spatie zet ik een vinkje aan of uit of klap ik een menu open. Met de pijltjes ga ik door de suggesties en keuzelijsten.
+
+Bij VoiceOver betekent VO dat je Ctrl en Option tegelijk indrukt. Met Cmd + F5 zet ik VoiceOver aan of uit en met Ctrl stopt hij met praten. Met VO + pijltje rechts of links ga ik naar het volgende of vorige ding. Met VO + Spatie druk ik op een knop of kies ik een optie. Met VO + U open ik de rotor, daar kies ik met pijltje links of rechts een lijst, ga ik met pijltje omhoog of omlaag erdoorheen en spring ik met Enter naar wat ik kies. Met VO + Shift + pijltje omlaag ga ik een groep in en met VO + Shift + pijltje omhoog ga ik er weer uit.
+
+Voor mijn eigen site wil ik ook VO + A proberen dan leest hij de hele pagina voor en VO + Cmd + H om van kop naar kop te springen.
+
+Bronnen zijn de workshop op DLO en [ns.nl](https://www.ns.nl).
+
 ### 30 nov - Privacy op het web en cookiemeldingen
 
 Bij de workshop onderzocht ik drie cookiemeldingen om te zien hoe goed je als bezoeker geïnformeerd wordt.
