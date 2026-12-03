@@ -30,6 +30,30 @@ Mijn idee is een skill tree, zoals in een game. Ik sta in het midden en daaromhe
 
 ### 2 dec - Formulieren
 
+Human consent component
+
+Voor het contactformulier op mijn site schetste ik twee ideeën om toestemming te vragen. Mijn idee was een formulier dat pas om toestemming vraagt op het moment dat je echt iets verstuurt in plaats van een popup over de hele site. Bij idee 1 staat onder het berichtvak een vinkje in een stippelkader met de zin dat je naam en e-mail alleen gebruikt worden om je te antwoorden. Daaronder staat de knop Verstuur en een regel dat je me kan mailen als je je gegevens wilt laten verwijderen. Idee 1 schetste ik op mobiel, tablet en desktop. Op desktop staat de kop links en het formulier rechts.
+
+![Schets van idee 1 op mobiel](readme-images/2dec-schets-idee-1-mobiel.webp)
+
+![Schets van idee 1 op tablet en desktop](readme-images/2dec-schets-idee-1-tablet-desktop.webp)
+
+Bij idee 2 staat onder de velden een kader Voordat ik je bericht verstuur met dezelfde uitleg en twee knoppen, Liever niet en Akkoord en verstuur. Ik koos idee 1.
+
+![Schets van idee 2 met het kader Voordat ik je bericht verstuur](readme-images/2dec-schets-idee-2-mobiel.webp)
+
+Toen maakte ik een wireflow van idee 1 in vier schermen. Bij elke pijl schreef ik wat je doet. Het eerste scherm is het lege formulier. Na het invullen is alles ingevuld maar ben ik het vinkje vergeten. Als je dan zonder vinkje op Verstuur drukt geeft de browser een melding bij de checkbox, Vink dit vakje aan als je door wilt gaan. Daar schreef ik bij dat ik zelf nog een rode rand wil maken. Als je het vinkje aanzet en verstuurt kom je op de pagina van Web3Forms met Succes en Go Back. Die is Engels en je verlaat mijn site, dat is het zwakke punt dat ik later wil verbeteren.
+
+![Wireflow van consent bij mijn contactformulier in vier schermen](readme-images/2dec-wireflow.jpg)
+
+Daarna heb ik mijn formulier in de HTML gelijk getrokken met de schetsen. Het formulier kreeg een eigen kop Praat met mij met een zin eronder. De labels staan nu los boven hun veld en zijn met for en id aan dat veld gekoppeld. De zin bij het vinkje heb ik wel veranderd ten opzichte van mijn schets. Nu staat er ook in dat je naam, mail en bericht via Web3Forms naar mij gaan. Onder het formulier staat dat je me kan mailen als je je gegevens wilt laten verwijderen. De fieldsets heb ik weggehaald.
+
+In de CSS heb ik van het formulier een grid gemaakt zodat alle velden onder elkaar staan en even breed zijn. Omdat de labels nu los staan moest de ruimte boven het label komen en niet eronder, anders leek elk label bij het veld erboven te horen. De velden kregen wat meer ruimte en ronde hoeken en de knop rekt niet meer uit over de hele breedte. Mijn states zijn gebleven, de rand wordt roze als je eroverheen gaat en groen als een veld goed is ingevuld, en de knop wordt pas groen als alles klopt.
+
+![Mijn contactformulier na de aanpassingen](readme-images/2dec-formulier.png)
+
+De rode rand bij het vinkje en een eigen bedankpagina in plaats van die van Web3Forms heb ik nog niet gemaakt.
+
 Zonder muis op ns.nl
 
 Ik plande op ns.nl een reis van Amsterdam naar Maastricht, vertrek om 12:00 met minimaal 10 minuten overstaptijd. Eerst alleen met het toetsenbord en daarna met VoiceOver. Het lukte allebei maar het kostte veel meer tijd en zoekwerk dan met de muis.
