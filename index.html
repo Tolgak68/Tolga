@@ -209,10 +209,37 @@
     </main>
 
     <footer>
-      <section>
-        <h2>Praat met mij</h2>
+      <!-- dit bolletje is een button die altijd rechtsonder in beeld staat
+           commandfor wijst naar de dialog met id contact
+           command show-modal opent hem als pop-up over de hele pagina
+           dit werkt zonder JavaScript de browser regelt het zelf
+           aria-label is de naam voor screenreaders want er staat alleen TK in -->
+      <button
+        class="bolletje"
+        commandfor="contact"
+        command="show-modal"
+        aria-label="Praat met mij"
+      >
+        TK
+      </button>
+
+      <!-- de dialog is de pop-up zelf en is onzichtbaar tot het bolletje hem opent
+           closedby any betekent dat hij ook sluit met Escape of een klik ernaast
+           aria-labelledby wijst naar de h2 zo weet een screenreader hoe de pop-up heet -->
+      <dialog id="contact" closedby="any" aria-labelledby="contact-titel">
+        <h2 id="contact-titel">Praat met mij</h2>
+        <!-- het kruisje sluit de pop-up met command close zonder JavaScript -->
+        <button
+          class="sluit"
+          commandfor="contact"
+          command="close"
+          aria-label="Sluit het contactformulier"
+        >
+          X
+        </button>
         <p>Stuur me een vraag of een reactie op een bolletje.</p>
-        <!-- contactformulier via web3forms.com, zij sturen het bericht door naar mijn mail -->
+        <!-- vanaf hier mijn eigen contactformulier van eerst niks aan veranderd
+             web3forms.com stuurt het bericht door naar mijn mail -->
         <form action="https://api.web3forms.com/submit" method="POST">
           <input
             type="hidden"
@@ -232,8 +259,17 @@
           </label>
           <button type="submit">Verstuur</button>
         </form>
-        <p>Wil je je gegevens laten verwijderen, mail me dan.</p>
+      </dialog>
+
+      <!-- kort stukje privacy in de footer hier hoort de vergeten regel volgens Sanne -->
+      <section>
+        <h2>Privacy</h2>
+        <p>
+          Wat je via het contactformulier stuurt gebruik ik alleen om je te
+          antwoorden. Wil je je gegevens laten verwijderen, mail me dan.
+        </p>
       </section>
+
       <ul>
         <li><a href="https://github.com/Tolgak68">GitHub</a></li>
         <li><a href="mailto:Tolga.kece@hva.nl">Mail</a></li>
