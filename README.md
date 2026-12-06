@@ -30,8 +30,6 @@ Mijn idee is een skill tree, zoals in een game. Ik sta in het midden en daaromhe
 
 ### 4 dec - Voortgangsgesprek en HTML valideren
 
-### 4 dec - Voortgangsgesprek en mijn site door de W3C validator
-
 Vrijdag had ik mijn eerste voortgangsgesprek van sprint 2 met Sanne. Hij wilde mijn website zien en zei dat er eigenlijk niks veranderd was behalve het contactformulier. Ik legde uit dat ik nog niet begonnen ben met het netwerk uit de CodePen van 25 nov, omdat ik bang ben dat ik dan niet toekom aan de opdrachten uit de workshops. Sanne zei dat het geen zin heeft als ik daar over een paar weken pas mee kom, want dan is het te laat. Dat ik er nog niet aan begonnen ben is niet goed.
 
 Daarna ging het over de stijl. Mijn visual research ging over mijn onderwerp en niet echt over mezelf. Sanne gaf zichzelf als voorbeeld. Bij hem is dat zwart, dat past bij hem en zit in zijn ontwerpen, en hij gebruikt vaak platte bolletjes in plaats van een 3D effect. Bij mij ziet hij dat nog niet op mijn site. Hij heeft mij nooit met zwart gezien en hij weet niet of de kleuren die ik nu gebruik echt bij mij passen.
