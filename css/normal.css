@@ -382,7 +382,7 @@ html:has(dialog[open]) {
    dat bolletje is 3em dus het midden ligt 1.5em terug */
 .verhaal {
   top: 0;
-  width: 3em;
+  width: 4em;
   transform-origin: -1.5em center;
 }
 
