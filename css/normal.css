@@ -316,6 +316,77 @@ html:has(dialog[open]) {
 }
 
 /**************************
+* MARK: Netwerk
+**************************/
+
+/* het netwerk krijgt een eigen vlak op de pagina
+   grid met place-items center zet ik precies in het midden
+   min-height geeft het vlak genoeg hoogte voor de takken
+   overflow-x clip knipt af wat op een smal scherm uitsteekt
+   anders kan de hele pagina opzij gaan scrollen */
+.netwerk {
+  display: grid;
+  place-items: center;
+  min-height: 24em;
+  overflow-x: clip;
+}
+
+/* ik ben het grote bolletje in het midden
+   position relative is nodig omdat de takken met absolute
+   vanaf dit bolletje gaan rekenen */
+.ik {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 5em;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: var(--paars);
+  color: var(--achtergrond);
+  font-family: "Bungee", system-ui;
+}
+
+/* dit is de truc van Sanne en geldt voor takken en verhalen allebei
+   position absolute met left 100% zet de div aan het einde van zijn ouder
+   rotate draait hem met de hoek die in de HTML staat
+   flex met justify-content end duwt het bolletje naar het uiteinde
+   het streepje is geen apart element maar een achtergrond
+   de linear-gradient is doorzichtig behalve een strook van 0.2em
+   precies in het midden en dat ziet eruit als een lijn */
+.tak,
+.verhaal {
+  position: absolute;
+  left: 100%;
+  height: 3em;
+  rotate: var(--hoek);
+  display: flex;
+  justify-content: end;
+  align-items: center;
+  background-image: linear-gradient(
+    transparent calc(50% - 0.1em),
+    var(--paars) 0 calc(50% + 0.1em),
+    transparent 0
+  );
+}
+
+/* een tak draait om het midden van ik
+   ik is 5em breed dus dat midden ligt 2.5em terug
+   dat is wat transform-origin hier zegt */
+.tak {
+  top: 1em;
+  width: 5em;
+  transform-origin: -2.5em center;
+}
+
+/* een verhaal draait om het bolletje van zijn eigen tak
+   dat bolletje is 3em dus het midden ligt 1.5em terug */
+.verhaal {
+  top: 0;
+  width: 3em;
+  transform-origin: -1.5em center;
+}
+
+/**************************
 * MARK: Main
 **************************/
 
