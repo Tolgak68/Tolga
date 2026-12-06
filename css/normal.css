@@ -189,6 +189,53 @@ form:valid button {
 }
 
 /**************************
+* MARK: Contact pop-up
+**************************/
+
+/* het bolletje staat altijd rechtsonder ook als je scrolt
+   dat doet position fixed
+   z-index zorgt dat hij boven de rest van de pagina ligt
+   aspect-ratio 1 maakt hem even breed als hoog
+   en border-radius 50% maakt er dan een rondje van
+   padding en margin moeten naar 0 anders wordt het geen rondje
+   want mijn buttons hebben al eigen padding */
+.bolletje {
+  position: fixed;
+  right: 1em;
+  bottom: 1em;
+  z-index: 10;
+  width: 4em;
+  aspect-ratio: 1;
+  padding: 0;
+  margin: 0;
+  border-radius: 50%;
+  background: var(--roze);
+  font-family: "Bungee", system-ui;
+}
+
+.bolletje:hover {
+  background: var(--paars);
+}
+
+/* het kruisje rechtsboven in de pop-up
+   position absolute zet hem op een vaste plek binnen de dialog */
+dialog .sluit {
+  position: absolute;
+  top: 0.5em;
+  right: 0.5em;
+  width: 2.5em;
+  aspect-ratio: 1;
+  padding: 0;
+  margin: 0;
+  border-radius: 50%;
+}
+
+/* de titel van de pop-up heeft geen ruimte erboven nodig */
+dialog h2 {
+  margin-top: 0;
+}
+
+/**************************
 * MARK: Main
 **************************/
 
