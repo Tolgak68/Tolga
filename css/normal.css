@@ -264,6 +264,57 @@ html:has(dialog[open]) {
   scrollbar-gutter: stable;
 }
 
+/* alles hieronder geldt alleen als Verminder beweging uit staat op je apparaat */
+@media (prefers-reduced-motion: no-preference) {
+  /* dicht is de pop-up klein en doorzichtig
+     transform-origin right bottom laat hem groeien vanuit de hoek van het bolletje
+     display en overlay hebben allow-discrete nodig
+     anders verdwijnt de pop-up bij het sluiten meteen in plaats van met de animatie */
+  dialog {
+    scale: 0;
+    opacity: 0;
+    transform-origin: right bottom;
+    transition:
+      scale 0.3s,
+      opacity 0.3s,
+      display 0.3s allow-discrete,
+      overlay 0.3s allow-discrete;
+  }
+
+  /* open is hij op volle grootte */
+  dialog[open] {
+    scale: 1;
+    opacity: 1;
+  }
+
+  /* starting-style is het beginpunt van de animatie bij het openen */
+  @starting-style {
+    dialog[open] {
+      scale: 0;
+      opacity: 0;
+    }
+  }
+
+  /* de donkere laag fadet mee in en uit */
+  dialog::backdrop {
+    opacity: 0;
+    transition:
+      opacity 0.3s,
+      display 0.3s allow-discrete,
+      overlay 0.3s allow-discrete;
+  }
+
+  dialog[open]::backdrop {
+    opacity: 1;
+  }
+
+  @starting-style {
+    dialog[open]::backdrop {
+      opacity: 0;
+    }
+  }
+}
+
 /**************************
 * MARK: Main
 **************************/
