@@ -40,7 +40,7 @@ Zijn sterkste feedback ging over mijn contactformulier. Nu staat het onderaan mi
 
 Na het gesprek schetste ik hoe dat eruit kan zien op mijn telefoon. Bovenaan staat mijn netwerk en rechtsonder een bolletje van mijn hoofd in een eigen stijl die bij mij past. Als je daarop klikt opent het contactformulier als pop-up over het netwerk. In de footer staan privacybeleid, GitHub en mail.
 
-![Schets van mijn netwerk met het contactformulier als pop-up](readme-images/4dec-schets-popup-formulier.jpg)
+![Schets van mijn netwerk met het contactformulier als pop-up](readme-images/4dec-schets-contact-popup.jpg)
 
 Daarna haalde ik mijn site door de validator van W3C. Er kwamen geen errors uit, alleen meldingen van het type Info. Die gingen allemaal over het schuine streepje aan het eind van elementen zoals meta, link en input. Dat streepje doet in HTML niks, daarom heb ik het laten staan.
 
