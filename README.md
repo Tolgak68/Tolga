@@ -28,6 +28,19 @@ Mijn idee is een skill tree, zoals in een game. Ik sta in het midden en daaromhe
 
 ## Learning Log
 
+### 4 dec - Practicum position en dialogs
+
+Ik deed het practicum position en dialogs in CodePen. In de eerste oefening blijft de header met position sticky bovenaan staan als je scrolt en de tekst die eronder door scrolt wordt wazig door een backdrop-filter. De knop rechtsonder staat vast met position fixed en de tussenkoppen blijven met sticky onder de header plakken. De kop van het vijfde item staat als een schuin label rechtsboven. Op een breed scherm valt de tekst in de aside in twee kolommen.
+
+In de tweede oefening maakte ik twee dialogs met het dialog element. De eerste opent over de hele pagina met een roze wazige laag erachter en dan kan je niet meer scrollen. Het kruisje om te sluiten staat rechtsboven. De tweede is een helpvenster rechtsonder en de rest van de pagina kan je gewoon blijven gebruiken. In de derde oefening gaan de dialogs open en dicht met een animatie, maar alleen als Verminder beweging uit staat.
+
+Dit ga ik gebruiken voor mijn eigen site. Het contactformulier wordt zo'n pop-up die opent als je op het bolletje rechtsonder klikt, zoals Sanne voorstelde.
+
+Bronnen zijn het practicum op DLO en mijn CodePen
+[Oefening 1](https://codepen.io/editor/Tolga-Kece/pen/01a24096-29c1-72be-b398-44d5aea93ed0)
+[Oefening 2](https://codepen.io/editor/Tolga-Kece/pen/01a24b3d-388f-70d9-a22a-43db121b4148)
+[Oefening 3](https://codepen.io/editor/Tolga-Kece/pen/01a24b4d-7f6e-76ea-85e6-db5fdfbdf077)
+
 ### 4 dec - Voortgangsgesprek en HTML valideren
 
 Vrijdag had ik mijn eerste voortgangsgesprek van sprint 2 met Sanne. Hij wilde mijn website zien en zei dat er eigenlijk niks veranderd was behalve het contactformulier. Ik legde uit dat ik nog niet begonnen ben met het netwerk uit de CodePen van 25 nov, omdat ik bang ben dat ik dan niet toekom aan de opdrachten uit de workshops. Sanne zei dat het geen zin heeft als ik daar over een paar weken pas mee kom, want dan is het te laat. Dat ik er nog niet aan begonnen ben is niet goed.
