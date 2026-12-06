@@ -28,6 +28,16 @@ Mijn idee is een skill tree, zoals in een game. Ik sta in het midden en daaromhe
 
 ## Learning Log
 
+### 4 dec - Contactformulier als pop-up achter een bolletje
+
+Ik heb de feedback van Sanne meteen doorgevoerd. Mijn contactformulier stond onderaan de pagina, nu zit het in een pop-up die opent als je op een bolletje rechtsonder klikt, precies zoals in mijn schets en praticum. In het bolletje staat nu tijdelijk zo een TK.
+
+Het bolletje is een button met commandfor en command. Die wijzen naar mijn dialog en openen hem zonder JavaScript de browser regelt het zelf, net als in het practicum. Het kruisje sluit hem met command close en door closedby any gaat hij ook dicht met Escape of door ernaast te klikken. Bij de NS oefening merkte ik hoe irritant knoppen zonder naam zijn voor een screenreader dus mijn bolletje en kruisje hebben allebei een aria-label en de pop-up heet via aria-labelledby gewoon Praat met mij.
+
+Voor de vormgeving gebruikte ik ook wat ik in het practicum oefende. Het bolletje hangt met position fixed rechtsonder, het kruisje staat met position absolute rechtsboven in de pop-up en de pop-up zelf heeft dezelfde paarse rand en ronde hoeken als mijn kaartjes. De backdrop is mijn donkere achtergrondkleur met twee tekens erachter die hem doorzichtig maken, plus een blur. Met html has en overflow clip kan de pagina niet meer scrollen zolang de pop-up open staat. De animatie komt uit oefening 3, de pop-up groeit vanuit de hoek van het bolletje door transform-origin en de backdrop fadet mee en dat alles alleen als Verminder beweging uit staat.
+
+De zin over je gegevens laten verwijderen staat niet meer los onder het formulier maar onder een eigen kopje Privacy in mijn footer, dat was ook feedback van Sanne.
+
 ### 4 dec - Practicum position en dialogs
 
 Ik deed het practicum position en dialogs in CodePen. In de eerste oefening blijft de header met position sticky bovenaan staan als je scrolt en de tekst die eronder door scrolt wordt wazig door een backdrop-filter. De knop rechtsonder staat vast met position fixed en de tussenkoppen blijven met sticky onder de header plakken. De kop van het vijfde item staat als een schuin label rechtsboven. Op een breed scherm valt de tekst in de aside in twee kolommen.
