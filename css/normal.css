@@ -386,6 +386,76 @@ html:has(dialog[open]) {
   transform-origin: -1.5em center;
 }
 
+/* het roze bolletje van een tak is een link naar die sectie op de pagina
+   flex-shrink 0 zorgt dat hij rond blijft en niet platgedrukt wordt
+   rotate met de hoek keer min 1 draait hem precies even ver terug
+   als zijn tak gedraaid is en zo blijft de naam rechtop staan
+   z-index legt het bolletje boven de streepjes van de verhalen */
+.tak > a {
+  position: relative;
+  flex-shrink: 0;
+  width: 3em;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: var(--roze);
+  color: var(--tekst);
+  text-decoration: none;
+  rotate: calc(var(--hoek) * -1);
+  z-index: 1;
+}
+
+.tak > a:hover {
+  background: var(--blauw);
+}
+
+/* de naam van de tak hangt onder zijn bolletje
+   top 100% zet hem eronder en translate schuift hem half terug
+   zodat hij precies in het midden staat
+   white-space nowrap houdt de naam op een regel
+   de achtergrond erachter zorgt dat er geen streepje door de naam loopt */
+.tak > a span {
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  translate: -50% 0;
+  white-space: nowrap;
+  padding: 0 0.3em;
+  border-radius: 0.3em;
+  background: var(--achtergrond);
+  font-family: "Rubik", system-ui;
+  font-size: 0.9em;
+  font-weight: 600;
+}
+
+/* het kleine blauwe bolletje van een verhaal */
+.verhaal > span {
+  width: 1.5em;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: var(--blauw);
+}
+
+/* een verhaal dat op slot zit is leeg met een stippelrand
+   net als de sloten in mijn lijst */
+.verhaal.dicht > span {
+  background: var(--achtergrond);
+  border: 0.15em dashed var(--paars);
+}
+
+/* op grotere schermen worden de takken langer
+   de hoeken blijven hetzelfde alleen de streepjes groeien */
+@media (width > 40em) {
+  .netwerk {
+    min-height: 32em;
+  }
+  .tak {
+    width: 8em;
+  }
+  .verhaal {
+    width: 10em;
+  }
+}
+
 /**************************
 * MARK: Main
 **************************/
