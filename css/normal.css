@@ -235,6 +235,35 @@ dialog h2 {
   margin-top: 0;
 }
 
+/* de pop-up zelf in dezelfde stijl als mijn kaartjes
+   min pakt de kleinste van de twee
+   dus op een telefoon wordt hij net zo breed als het scherm min wat lucht */
+dialog {
+  width: min(30em, 100% - 2em);
+  padding: 2em;
+  border: 0.1em solid var(--paars);
+  border-radius: 1em;
+  background: var(--achtergrond);
+  color: var(--tekst);
+}
+
+/* backdrop is de laag achter de pop-up over de hele pagina
+   de kleur is mijn donkere achtergrondkleur
+   de laatste twee tekens bb maken hem een beetje doorzichtig
+   en de blur maakt de pagina erachter wazig */
+dialog::backdrop {
+  background-color: #15111fbb;
+  backdrop-filter: blur(0.5em);
+}
+
+/* zolang er een dialog open staat kan de pagina erachter niet scrollen
+   scrollbar-gutter houdt de ruimte van de scrollbalk vast
+   zo verspringt de pagina niet */
+html:has(dialog[open]) {
+  overflow: clip;
+  scrollbar-gutter: stable;
+}
+
 /**************************
 * MARK: Main
 **************************/
