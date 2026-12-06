@@ -28,6 +28,28 @@ Mijn idee is een skill tree, zoals in een game. Ik sta in het midden en daaromhe
 
 ## Learning Log
 
+### 4 dec - Voortgangsgesprek en HTML valideren
+
+### 4 dec - Voortgangsgesprek en mijn site door de W3C validator
+
+Vrijdag had ik mijn eerste voortgangsgesprek van sprint 2 met Sanne. Hij wilde mijn website zien en zei dat er eigenlijk niks veranderd was behalve het contactformulier. Ik legde uit dat ik nog niet begonnen ben met het netwerk uit de CodePen van 25 nov, omdat ik bang ben dat ik dan niet toekom aan de opdrachten uit de workshops. Sanne zei dat het geen zin heeft als ik daar over een paar weken pas mee kom, want dan is het te laat. Dat ik er nog niet aan begonnen ben is niet goed.
+
+Daarna ging het over de stijl. Mijn visual research ging over mijn onderwerp en niet echt over mezelf. Sanne gaf zichzelf als voorbeeld. Bij hem is dat zwart, dat past bij hem en zit in zijn ontwerpen, en hij gebruikt vaak platte bolletjes in plaats van een 3D effect. Bij mij ziet hij dat nog niet op mijn site. Hij heeft mij nooit met zwart gezien en hij weet niet of de kleuren die ik nu gebruik echt bij mij passen.
+
+Zijn sterkste feedback ging over mijn contactformulier. Nu staat het onderaan mijn pagina, maar als mijn netwerk straks de hele pagina vult past het daar niet meer. Sanne zei dat het formulier beter in een pop-up kan die opent als je op een bolletje klikt. Hoe dat moet leer ik in het practicum position en dialogs. De zin onder mijn formulier over gegevens laten verwijderen hoort volgens hem niet daar maar bij een privacybeleid. Mijn site is één pagina en het enige wat ik erover kan zeggen is die ene zin, dus ik wil een kort stukje privacy in mijn footer zetten met die zin erin.
+
+Na het gesprek schetste ik hoe dat eruit kan zien op mijn telefoon. Bovenaan staat mijn netwerk en rechtsonder een bolletje van mijn hoofd in een eigen stijl die bij mij past. Als je daarop klikt opent het contactformulier als pop-up over het netwerk. In de footer staan privacybeleid, GitHub en mail.
+
+![Schets van mijn netwerk met het contactformulier als pop-up](readme-images/4dec-schets-popup-formulier.jpg)
+
+Daarna haalde ik mijn site door de validator van W3C. Er kwamen geen errors uit, alleen meldingen van het type Info. Die gingen allemaal over het schuine streepje aan het eind van elementen zoals meta, link en input. Dat streepje doet in HTML niks, daarom heb ik het laten staan.
+
+![De W3C validator met alleen Info meldingen en geen errors](readme-images/4dec-w3c-validator.png)
+
+De check-out. HTML validatie is checken of je HTML goed geschreven en goed gestructureerd is. Het is de basis van een toegankelijke website en maakt hem makkelijker te bouwen en te onderhouden. Ik deed het door de URL van mijn site in de validator te zetten. Wat me opviel is dat er bij mij alleen Info meldingen waren en geen errors. De feedback van Sanne staat hierboven.
+
+Bronnen zijn de les op DLO en de [validator van W3C](https://validator.w3.org/nu/).
+
 ### 2 dec - Formulieren
 
 De check-out
