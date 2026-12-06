@@ -28,6 +28,55 @@
     </header>
 
     <main>
+      <!-- mijn netwerk gebouwd met de techniek uit de CodePen van Sanne
+           elke tak is een div die aan het bolletje van zijn ouder hangt
+           en daar omheen draait met een eigen hoek
+           die hoek staat als custom property in de HTML zelf
+           zo heeft elke tak en elk verhaal zijn eigen plek in de cirkel
+           nav eromheen omdat het netwerk ook navigatie is
+           aria-label geeft die nav een naam voor screenreaders -->
+      <nav class="netwerk" aria-label="Mijn takken">
+        <!-- ik ben het grote bolletje in het midden alles groeit hieruit -->
+        <div class="ik">
+          Ik
+          <!-- elke tak heeft een link die naar zijn sectie op de pagina springt
+               de verhalen zijn de kleine bolletjes aan die tak
+               evenveel als er kaartjes in die sectie staan
+               een verhaal met class dicht is een kaartje dat op slot zit -->
+          <div class="tak" style="--hoek: -130deg">
+            <a href="#gamen"><span>Gamen</span></a>
+            <div class="verhaal" style="--hoek: -35deg"><span></span></div>
+            <div class="verhaal" style="--hoek: 35deg"><span></span></div>
+          </div>
+          <div class="tak" style="--hoek: -58deg">
+            <a href="#de-gym"><span>De gym</span></a>
+            <div class="verhaal" style="--hoek: -45deg"><span></span></div>
+            <div class="verhaal" style="--hoek: 0deg"><span></span></div>
+            <div class="verhaal dicht" style="--hoek: 45deg"><span></span></div>
+          </div>
+          <div class="tak" style="--hoek: 14deg">
+            <a href="#ondernemen"><span>Ondernemen</span></a>
+            <div class="verhaal" style="--hoek: -60deg"><span></span></div>
+            <div class="verhaal" style="--hoek: -20deg"><span></span></div>
+            <div class="verhaal" style="--hoek: 20deg"><span></span></div>
+            <div class="verhaal dicht" style="--hoek: 60deg"><span></span></div>
+          </div>
+          <div class="tak" style="--hoek: 86deg">
+            <a href="#school"><span>School</span></a>
+            <div class="verhaal" style="--hoek: -60deg"><span></span></div>
+            <div class="verhaal" style="--hoek: -20deg"><span></span></div>
+            <div class="verhaal" style="--hoek: 20deg"><span></span></div>
+            <div class="verhaal" style="--hoek: 60deg"><span></span></div>
+          </div>
+          <div class="tak" style="--hoek: 158deg">
+            <a href="#hoe-ik-denk"><span>Hoe ik denk</span></a>
+            <div class="verhaal" style="--hoek: -60deg"><span></span></div>
+            <div class="verhaal" style="--hoek: -20deg"><span></span></div>
+            <div class="verhaal" style="--hoek: 20deg"><span></span></div>
+            <div class="verhaal" style="--hoek: 60deg"><span></span></div>
+          </div>
+        </div>
+      </nav>
       <section id="gamen">
         <h2>Gamen</h2>
         <ol>
