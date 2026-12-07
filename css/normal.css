@@ -420,11 +420,9 @@ html:has(dialog[open]) {
   translate: -50% 0;
   white-space: nowrap;
   padding: 0 0.3em;
-  border-radius: 0.3em;
   background: var(--achtergrond);
   font-family: "Rubik", system-ui;
   font-size: 0.9em;
-  font-weight: 600;
 }
 
 /* het kleine blauwe bolletje van een verhaal */
