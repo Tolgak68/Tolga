@@ -324,6 +324,13 @@ textarea:valid:focus {
   outline-color: var(--groen);
 }
 
+/* een vinkje achter het label zodat je niet alleen aan de kleur ziet dat een hokje goed is */
+label:has(+ input:valid)::after,
+label:has(+ textarea:valid)::after {
+  content: " ✓";
+  color: var(--groen);
+}
+
 button {
   padding: 0.5em 1.5em;
   border: none;
