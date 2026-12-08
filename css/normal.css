@@ -75,6 +75,13 @@ a:hover {
   color: var(--roze);
 }
 
+/* een duidelijke roze rand als je met tab op een link komt
+   net als bij mijn formulier zodat je altijd ziet waar je bent */
+a:focus {
+  outline: 0.2em solid var(--roze);
+  outline-offset: 0.2em;
+}
+
 /**************************
 * MARK: Skiplink
 **************************/
@@ -96,7 +103,6 @@ body > a:first-of-type:focus {
   outline: 0.2em dashed var(--blauw);
   outline-offset: 0.2em;
 }
-
 
 /**************************
 * MARK: Header
@@ -422,7 +428,8 @@ form:valid button {
   z-index: 1;
 }
 
-.tak > a:hover {
+.tak > a:hover,
+.tak > a:focus {
   background: var(--blauw);
 }
 
