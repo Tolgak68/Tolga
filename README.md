@@ -30,6 +30,10 @@ Mijn idee is een skill tree, zoals in een game. Ik sta in het midden en daaromhe
 
 ### 7 dec - Toegankelijkheid testen
 
+De check-out
+
+ WCAG staat voor Web Content Accessibility Guidelines, dat zijn de richtlijnen van W3C voor toegankelijke websites. A11y staat voor accessibility, omdat er 11 letters tussen de a en de y zitten. De screenreader vond ik lastiger dan alleen het toetsenbord. De toetsen van VoiceOver en de rotor waren nieuw voor mij. Ik moet nog oefenen met VoiceOver bedienen, focus styles maken, hoog contrast en goede linkteksten schrijven. Rekening houden met mensen die blind zijn vind ik het lastigst. Mijn netwerk van bolletjes is een visueel idee en dat is lastig te vertalen naar een screenreader. Ik voel me soms beperkt, want voor mijn netwerk moet ik extra werk doen zodat het voor iedereen werkt. De basis werkt wel al. Onder de bolletjes zitten gewone links, de kleuren passen zich aan licht en donker aan en de animatie draait alleen als iemand reduced motion niet aan heeft.
+
 De derde test deed ik met de WCAG checklist. De punten over plaatjes, video en audio sloeg ik over want die heb ik niet op mijn site.
 
 Veel punten kloppen al. Mijn tekst is gewoon Nederlands zonder moeilijke beeldspraak. Mijn html heeft lang nl en een titel, zoomen staat aan en de validator van W3C geeft geen errors. Mijn koppen staan op volgorde met één h1, mijn kaartjes staan in een ol en mijn links en knoppen zijn echte a en button elementen. Al mijn tekst haalt het contrast. De laagste is mijn blauwe link Home met 5,1 op mijn donkere achtergrond en daar moet 4,5 zijn. Mijn bolletjes halen ook ruim de 3 die nodig is. De animatie van mijn pop-up staat uit als Verminder beweging aan staat.
