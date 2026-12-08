@@ -30,6 +30,30 @@ Mijn idee is een skill tree, zoals in een game. Ik sta in het midden en daaromhe
 
 ### 7 dec - Toegankelijkheid testen
 
+De derde test deed ik met de WCAG checklist. De punten over plaatjes, video en audio sloeg ik over want die heb ik niet op mijn site.
+
+Veel punten kloppen al. Mijn tekst is gewoon Nederlands zonder moeilijke beeldspraak. Mijn html heeft lang nl en een titel, zoomen staat aan en de validator van W3C geeft geen errors. Mijn koppen staan op volgorde met één h1, mijn kaartjes staan in een ol en mijn links en knoppen zijn echte a en button elementen. Al mijn tekst haalt het contrast. De laagste is mijn blauwe link Home met 5,1 op mijn donkere achtergrond en daar moet 4,5 zijn. Mijn bolletjes halen ook ruim de 3 die nodig is. De animatie van mijn pop-up staat uit als Verminder beweging aan staat.
+
+Mijn site werkt in licht en donker door light-dark in mijn kleuren.
+
+![Mijn site in de lichte modus](readme-images/7dec-checklist-licht.png)
+
+Op 200 procent zoom past alles nog en hoef ik niet opzij te scrollen.
+
+![Mijn site op 200 procent zoom waar alles nog past](readme-images/7dec-checklist-zoom200.png)
+
+Op een scherm van 320 pixels breed hoef ik ook niet opzij te scrollen, maar vallen een paar blauwe bolletjes van mijn netwerk net van de rand af.
+
+![Op 320 pixels breed vallen een paar blauwe bolletjes van de rand](readme-images/7dec-checklist-320.png)
+
+In de modus voor hoog contrast verdwijnt bijna mijn hele netwerk. De bolletjes en streepjes zijn achtergrondkleuren en die haalt die modus weg, dus je ziet alleen de namen nog los staan. Van mijn bolletje rechtsonder blijft alleen TK over.
+
+![In hoog contrast zie je van mijn netwerk alleen nog de namen](readme-images/7dec-checklist-hoogcontrast.png)
+
+Een goed ingevuld veld krijgt alleen een groene rand en de knop wordt alleen groen, dat zie je niet als je geen kleur ziet.
+
+Goed zijn mijn code, de koppen, de lijsten, het contrast, licht en donker, het zoomen en de animatie. Nog niet goed zijn de links van de webring die niet zeggen waar ze heen gaan, de skip link, de dunne focusrand, hoog contrast, de bolletjes op 320 pixels en de groene rand die alleen kleur is.
+
 De tweede test deed ik met alleen het toetsenbord in Chrome. Bij de eerste Tab kom ik meteen op Home in mijn header. Ik heb dus geen skip link waarmee je in één keer naar de inhoud springt.
 
 ![De eerste Tab komt op Home in mijn header](readme-images/7dec-toetsenbord-home.png)
