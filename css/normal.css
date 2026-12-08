@@ -143,7 +143,8 @@ footer ul {
    aspect-ratio 1 maakt hem even breed als hoog
    en border-radius 50% maakt er dan een rondje van
    padding moet naar 0 anders staat TK niet in het midden
-   want mijn buttons hebben al eigen padding */
+   want mijn buttons hebben al eigen padding 
+   forced-color-adjust none houdt het rondje zichtbaar bij hoog contrast */
 .bolletje {
   position: fixed;
   right: 1em;
@@ -154,6 +155,7 @@ footer ul {
   border-radius: 50%;
   background: var(--roze);
   font-family: "Bungee", system-ui;
+  forced-color-adjust: none;
 }
 
 .bolletje:hover {
@@ -358,12 +360,15 @@ form:valid button {
    grid met place-items center zet ik precies in het midden
    min-height geeft het vlak genoeg hoogte voor de takken
    overflow-x clip knipt af wat op een smal scherm uitsteekt
-   anders kan de hele pagina opzij gaan scrollen */
+   anders kan de hele pagina opzij gaan scrollen
+   forced-color-adjust none houdt mijn eigen kleuren bij hoog contrast
+   anders haalt de browser alle achtergronden weg en is mijn netwerk onzichtbaar */
 .netwerk {
   display: grid;
   place-items: center;
   min-height: 24em;
   overflow-x: clip;
+  forced-color-adjust: none;
 }
 
 /* ik ben het grote bolletje in het midden
