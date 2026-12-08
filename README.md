@@ -28,6 +28,48 @@ Mijn idee is een skill tree, zoals in een game. Ik sta in het midden en daaromhe
 
 ## Learning Log
 
+### 7 dec - Toegankelijkheid testen
+
+De tweede test deed ik met alleen het toetsenbord in Chrome. Bij de eerste Tab kom ik meteen op Home in mijn header. Ik heb dus geen skip link waarmee je in één keer naar de inhoud springt.
+
+![De eerste Tab komt op Home in mijn header](readme-images/7dec-toetsenbord-home.png)
+
+Daarna gaat Tab langs Learning Log, de vijf bolletjes van mijn netwerk, de drie links van de webring, mijn bolletje rechtsonder en GitHub en Mail. Alles is dus te bereiken en de volgorde is van boven naar beneden. De bolletjes van mijn netwerk gaan met de klok mee van Gamen tot Hoe ik denk. Met Enter op een bolletje spring ik naar die tak op de pagina.
+
+Mijn links hebben alleen de dunne blauwe focusrand van de browser. Die kunnen wat opvallender naar mijn mening dus die ga ik aanpassen.
+
+![De dunne blauwe focusrand om het bolletje Gamen](readme-images/7dec-toetsenbord-tak.png)
+
+Mijn bolletje rechtsonder en de velden in de pop-up hebben wel een dikke roze focusrand. Met Enter op het bolletje gaat de pop-up open en staat de focus meteen op het kruisje. Met Tab blijf ik in de pop-up, langs de velden, het vinkje en Verstuur. Met Escape gaat hij dicht en staat de focus weer op het bolletje.
+
+![De pop-up is open met Enter en de focus staat op het kruisje](readme-images/7dec-toetsenbord-popup.png)
+
+![Na Escape staat de focus weer op mijn bolletje rechtsonder](readme-images/7dec-toetsenbord-terug.png)
+
+Goed zijn dat alles te bereiken is, de volgorde en hoe de pop-up met het toetsenbord werkt. Nog niet goed zijn dat er geen skip link is en dat de focusrand van mijn links te dun is, vooral bij de bolletjes van mijn netwerk.
+
+De eerste test deed ik met VoiceOver in Chrome. Met VO+U opende ik de rotor. Bij Koppen zag ik dat mijn koppen goed op volgorde staan. Eerst mijn h1 dan per tak een h2 en per kaartje een h3. Daaronder staan de webring en Privacy ook als h2.
+
+![De rotor van VoiceOver met al mijn koppen op volgorde](readme-images/7dec-voiceover-koppen.png)
+
+Bij Links zag ik dat al mijn links een naam hebben. De vijf bolletjes van mijn netwerk heten gewoon Gamen, De gym, Ondernemen, School en Hoe ik denk. Alleen de links van de webring heten previous, random en next. Dat is Engels en je hoort niet dat het om de sites van anderen gaat.
+
+![De rotor met al mijn links en onderaan previous, random en next van de webring](readme-images/7dec-voiceover-links.png)
+
+Bij Oriëntatiepunten staan banner, hoofd en voettekst goed. Mijn netwerk heet Mijn takken navigatie door het aria-label, maar de navigatie in mijn header en die van de webring heten allebei alleen navigatie. Dan weet je niet welke welke is.
+
+![De rotor met oriëntatiepunten waar twee keer navigatie zonder naam staat](readme-images/7dec-voiceover-orientatiepunten.png)
+
+Bij mijn bolletje rechtsonder zegt VoiceOver Praat met mij, knop, voettekst. Dat komt door het aria-label en dat is duidelijk. Maar op het bolletje staat TK en dat zit niet in de naam. Iemand die zijn computer met zijn stem bestuurt en klik TK zegt, komt er dan niet.
+
+![VoiceOver op mijn bolletje zegt Praat met mij, knop, voettekst](readme-images/7dec-voiceover-bolletje.png)
+
+In de pop-up zegt VoiceOver bij het eerste veld Naam, vereist, bewerk tekst. Mijn labels en required werken dus.
+
+![VoiceOver in de pop-up op het veld Naam zegt Naam, vereist, bewerk tekst](readme-images/7dec-voiceover-naam.png)
+
+Goed zijn mijn koppen, de namen van mijn links en knoppen en het formulier in de pop-up. Nog niet goed zijn de Engelse links van de webring, de twee navigaties zonder naam en dat TK niet in de naam van het bolletje staat.
+
 ### 4 dec - Contactformulier als pop-up achter een bolletje
 
 Ik heb de feedback van Sanne meteen doorgevoerd. Mijn contactformulier stond onderaan de pagina, nu zit het in een pop-up die opent als je op een bolletje rechtsonder klikt, precies zoals in mijn schets en praticum. In het bolletje staat nu tijdelijk zo een TK.
