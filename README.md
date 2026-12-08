@@ -28,6 +28,28 @@ Mijn idee is een skill tree, zoals in een game. Ik sta in het midden en daaromhe
 
 ## Learning Log
 
+### 8 dec - Toegankelijkheid van mijn site verbeterd
+
+Mijn skip link heb ik gemaakt zoals in het practicum van Vasilis. Het is de eerste link in mijn body en hij gaat naar mijn main met id main. Met body > a:first-of-type staat hij met top -5em boven het scherm en als hij focus krijgt zakt hij naar top 0. Ik gaf hem mijn eigen roze en een blauwe stippelrand.
+
+![Na de eerste Tab staat mijn skip link Direct naar de inhoud linksboven](readme-images/8dec-skiplink.png)
+
+Mijn links hebben nu dezelfde dikke roze focusrand als mijn formulier, met outline en outline-offset op a:focus. De bolletjes van mijn netwerk worden bij focus ook blauw net als bij hover, zo valt de roze rand eromheen goed op.
+
+![Het bolletje Gamen is blauw met een roze rand als het focus heeft](readme-images/8dec-focus.png)
+
+De navigatie in mijn header heet nu Hoofdmenu door een aria-label, dus er staan geen twee navigaties zonder naam meer. Mijn bolletje rechtsonder heet nu TK, praat met mij, zodat TK ook in de naam zit voor iemand die met zijn stem klik TK zegt.
+
+Bij een goed ingevuld veld staat nu een groen vinkje achter het label, zodat je het niet alleen aan de kleur ziet. Dat deed ik met label:has(+ input:valid)::after en content. De plus en after waren nieuw voor mij. De plus betekent het element dat direct na het label komt.
+
+![Achter Naam staat een groen vinkje en bij E-mail nog niet want test@ is geen heel adres](readme-images/8dec-vinkjes.png)
+
+Voor hoog contrast zette ik forced-color-adjust none op mijn netwerk en mijn bolletje rechtsonder. Dat had ik nog niet in de les gehad. Zonder die regel haalt de browser alle achtergronden weg en mijn bolletjes en streepjes zijn allemaal achtergronden. Nu blijven daar mijn eigen kleuren staan en krijgt de rest van mijn site de kleuren van de gebruiker.
+
+![In hoog contrast is mijn netwerk weer te zien en zijn mijn links geel](readme-images/8dec-hoogcontrast.png)
+
+Twee dingen heb ik bewust niet opgelost. De links previous, random en next komen uit main.js van de docenten en die laat ik zoals ze zijn. Door de kop Digitaal Tuintje Webring snap je wel wat ze doen. De bolletjes die op 320 pixels van de rand vallen laat ik ook zo, want zo smal wordt een scherm bijna nooit.
+
 ### 7 dec - Toegankelijkheid testen
 
 De check-out
