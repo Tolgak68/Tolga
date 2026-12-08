@@ -21,7 +21,9 @@
 **************************/
 
 html {
-  /* zonder deze regel werken de light-dark() kleuren hieronder niet */
+  /* deze regel zegt dat mijn site licht en donker kan
+     daardoor werken de light-dark() kleuren hieronder
+     de meta in mijn html zegt hetzelfde dus een van de twee is genoeg */
   color-scheme: light dark;
 
   /* kleuren uit mijn mini style guide, eerst licht dan donker */
@@ -109,7 +111,6 @@ footer ul {
 /* grid zet alle velden onder elkaar en maakt ze even breed */
 form {
   display: grid;
-  max-width: 30em;
 }
 
 /* het label staat los van zijn veld dus de ruimte komt erboven en maar een klein beetje eronder */
@@ -194,20 +195,18 @@ form:valid button {
 
 /* het bolletje staat altijd rechtsonder ook als je scrolt
    dat doet position fixed
-   z-index zorgt dat hij boven de rest van de pagina ligt
+   hij staat als laatste in mijn html dus de browser tekent hem al boven de rest
    aspect-ratio 1 maakt hem even breed als hoog
    en border-radius 50% maakt er dan een rondje van
-   padding en margin moeten naar 0 anders wordt het geen rondje
+   padding moet naar 0 anders staat TK niet in het midden
    want mijn buttons hebben al eigen padding */
 .bolletje {
   position: fixed;
   right: 1em;
   bottom: 1em;
-  z-index: 10;
   width: 4em;
   aspect-ratio: 1;
   padding: 0;
-  margin: 0;
   border-radius: 50%;
   background: var(--roze);
   font-family: "Bungee", system-ui;
@@ -381,25 +380,21 @@ html:has(dialog[open]) {
 /* een verhaal draait om het bolletje van zijn eigen tak
    dat bolletje is 3em dus het midden ligt 1.5em terug */
 .verhaal {
-  top: 0;
   width: 4em;
   transform-origin: -1.5em center;
 }
 
 /* het roze bolletje van een tak is een link naar die sectie op de pagina
-   flex-shrink 0 zorgt dat hij rond blijft en niet platgedrukt wordt
    rotate met de hoek keer min 1 draait hem precies even ver terug
    als zijn tak gedraaid is en zo blijft de naam rechtop staan
    z-index legt het bolletje boven de streepjes van de verhalen */
 .tak > a {
   position: relative;
-  flex-shrink: 0;
   width: 3em;
   aspect-ratio: 1;
   border-radius: 50%;
   background: var(--roze);
   color: var(--tekst);
-  text-decoration: none;
   rotate: calc(var(--hoek) * -1);
   z-index: 1;
 }
