@@ -87,7 +87,10 @@ a:focus {
 **************************/
 
 /* de skiplink uit het practicum van vasilis
-   hij staat boven het scherm en zakt naar beneden als hij focus krijgt */
+   het is de allereerste link op de pagina dus de eerste tab stop
+   met top -5em staat hij boven het scherm geparkeerd en zie je hem niet
+   krijgt hij focus dan springt top naar 0 en schuift hij in beeld
+   met enter spring je dan meteen naar main en sla je het menu over */
 body > a:first-of-type {
   position: absolute;
   top: -5em;
@@ -144,7 +147,8 @@ footer ul {
    en border-radius 50% maakt er dan een rondje van
    padding moet naar 0 anders staat TK niet in het midden
    want mijn buttons hebben al eigen padding 
-   forced-color-adjust none houdt het rondje zichtbaar bij hoog contrast */
+   forced-color-adjust none houdt het rondje zichtbaar bij hoog contrast
+   dat is een instelling die alle achtergronden weghaalt en dit rondje is een achtergrond*/
 .bolletje {
   position: fixed;
   right: 1em;
@@ -321,12 +325,17 @@ textarea:valid {
   border-color: var(--groen);
 }
 
+/* een goed ingevuld veld houdt ook bij focus zijn groene kleur in plaats van roze */
 input:valid:focus,
 textarea:valid:focus {
   outline-color: var(--groen);
 }
 
-/* een vinkje achter het label zodat je niet alleen aan de kleur ziet dat een hokje goed is */
+/* een vinkje achter het label zodat je niet alleen aan de kleur ziet dat een hokje goed is
+   has met de plus pakt het label waar direct een goed ingevuld veld naast staat
+   ::after plakt een stukje nepinhoud aan het einde van dat label
+   en content zegt wat dat stukje is
+   het vinkje staat dus niet in mijn html de css tekent hem erbij */
 label:has(+ input:valid)::after,
 label:has(+ textarea:valid)::after {
   content: " ✓";
@@ -440,6 +449,7 @@ form:valid button {
   z-index: 1;
 }
 
+/* bij hover en bij tab focus wordt het bolletje blauw zo zie je ook zonder muis waar je bent */
 .tak > a:hover,
 .tak > a:focus {
   background: var(--blauw);
