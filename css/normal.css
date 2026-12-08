@@ -76,6 +76,29 @@ a:hover {
 }
 
 /**************************
+* MARK: Skiplink
+**************************/
+
+/* de skiplink uit het practicum van vasilis
+   hij staat boven het scherm en zakt naar beneden als hij focus krijgt */
+body > a:first-of-type {
+  position: absolute;
+  top: -5em;
+  margin: 1em;
+  padding: 1em;
+  border-radius: 0.3em;
+  background: var(--roze);
+  color: var(--achtergrond);
+}
+
+body > a:first-of-type:focus {
+  top: 0;
+  outline: 0.2em dashed var(--blauw);
+  outline-offset: 0.2em;
+}
+
+
+/**************************
 * MARK: Header
 **************************/
 
