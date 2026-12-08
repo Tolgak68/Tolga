@@ -105,91 +105,6 @@ footer ul {
 }
 
 /**************************
-* MARK: Formulier
-**************************/
-
-/* grid zet alle velden onder elkaar en maakt ze even breed */
-form {
-  display: grid;
-}
-
-/* het label staat los van zijn veld dus de ruimte komt erboven en maar een klein beetje eronder */
-label {
-  margin-block: 1em 0.25em;
-}
-
-/* bij de checkbox staat het vakje naast de tekst in plaats van erboven */
-label:has(input[type="checkbox"]) {
-  display: flex;
-  align-items: baseline;
-  gap: 0.5em;
-}
-
-/* zonder deze regel hebben de hokjes en de knop een ander lettertype dan de rest van mijn site */
-input,
-textarea,
-button {
-  font: inherit;
-}
-
-input,
-textarea {
-  padding: 0.5em;
-  border: 0.1em solid var(--paars);
-  border-radius: 0.5em;
-}
-
-/* door 10lh aan te passen verander ik hoeveel regels het berichtvak minimaal hoog is, met field-sizing groeit hij mee als je meer typt */
-textarea {
-  field-sizing: content;
-  min-height: 10lh;
-  padding: 1em;
-  caret-color: var(--roze);
-}
-
-input:focus,
-textarea:focus,
-button:focus {
-  outline: 0.2em solid var(--roze);
-  outline-offset: 0.2em;
-}
-
-input:hover,
-textarea:hover {
-  border-color: var(--roze);
-}
-
-/* valid: zodra een hokje goed is ingevuld wordt de rand groen */
-input:valid,
-textarea:valid {
-  border-color: var(--groen);
-}
-
-input:valid:focus,
-textarea:valid:focus {
-  outline-color: var(--groen);
-}
-
-button {
-  padding: 0.5em 1.5em;
-  border: none;
-  border-radius: 1em;
-  background: var(--paars);
-  color: var(--achtergrond);
-  justify-self: start;
-  margin-block-start: 1em;
-}
-
-button:hover {
-  background: var(--roze);
-}
-
-/* pas als het hele formulier klopt wordt de knop groen */
-form:valid button {
-  background: var(--groen);
-}
-
-/**************************
 * MARK: Contact pop-up
 **************************/
 
@@ -312,6 +227,91 @@ html:has(dialog[open]) {
       opacity: 0;
     }
   }
+}
+
+/**************************
+* MARK: Formulier
+**************************/
+
+/* grid zet alle velden onder elkaar en maakt ze even breed */
+form {
+  display: grid;
+}
+
+/* het label staat los van zijn veld dus de ruimte komt erboven en maar een klein beetje eronder */
+label {
+  margin-block: 1em 0.25em;
+}
+
+/* bij de checkbox staat het vakje naast de tekst in plaats van erboven */
+label:has(input[type="checkbox"]) {
+  display: flex;
+  align-items: baseline;
+  gap: 0.5em;
+}
+
+/* zonder deze regel hebben de hokjes en de knop een ander lettertype dan de rest van mijn site */
+input,
+textarea,
+button {
+  font: inherit;
+}
+
+input,
+textarea {
+  padding: 0.5em;
+  border: 0.1em solid var(--paars);
+  border-radius: 0.5em;
+}
+
+/* door 10lh aan te passen verander ik hoeveel regels het berichtvak minimaal hoog is, met field-sizing groeit hij mee als je meer typt */
+textarea {
+  field-sizing: content;
+  min-height: 10lh;
+  padding: 1em;
+  caret-color: var(--roze);
+}
+
+input:focus,
+textarea:focus,
+button:focus {
+  outline: 0.2em solid var(--roze);
+  outline-offset: 0.2em;
+}
+
+input:hover,
+textarea:hover {
+  border-color: var(--roze);
+}
+
+/* valid: zodra een hokje goed is ingevuld wordt de rand groen */
+input:valid,
+textarea:valid {
+  border-color: var(--groen);
+}
+
+input:valid:focus,
+textarea:valid:focus {
+  outline-color: var(--groen);
+}
+
+button {
+  padding: 0.5em 1.5em;
+  border: none;
+  border-radius: 1em;
+  background: var(--paars);
+  color: var(--achtergrond);
+  justify-self: start;
+  margin-block-start: 1em;
+}
+
+button:hover {
+  background: var(--roze);
+}
+
+/* pas als het hele formulier klopt wordt de knop groen */
+form:valid button {
+  background: var(--groen);
 }
 
 /**************************
