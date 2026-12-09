@@ -150,7 +150,7 @@ In de les werkten we weer in teams aan twee hoofdvragen. Bij de vraag wie verant
 
 Bij de vraag of een machine onderscheid kan maken tussen informatie, propaganda en desinformatie was het andersom. Het andere team schreef de deelvragen en wij kozen de onderzoeksmethodes. Dat werden vooral guideline conformity analysis, literature study en expert interviews.
 
-![Onze onderzoeksmethodes bij de vraag of een machine propaganda kan herkennen](readme-images/7dec-geek-methodes.jpg)Contactformulier als pop-up achter een bolletje.
+![Onze onderzoeksmethodes bij de vraag of een machine propaganda kan herkennen](readme-images/7dec-geek-methodes.jpg)
 
 Bronnen zijn de geek op DLO, de video The Internet Just Changed en de twee artikelen van het huiswerk.
 
