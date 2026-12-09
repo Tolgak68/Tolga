@@ -134,6 +134,18 @@ In de pop-up zegt VoiceOver bij het eerste veld Naam, vereist, bewerk tekst. Mij
 
 Goed zijn mijn koppen, de namen van mijn links en knoppen en het formulier in de pop-up. Nog niet goed zijn de Engelse links van de webring, de twee navigaties zonder naam en dat TK niet in de naam van het bolletje staat.
 
+### 7 dec - Bi-weekly geek 2
+
+Het onderwerp was het web en de wet. Ter voorbereiding heb ik gekeken wat er als huiswerk stond. Dat waren de video The Internet Just Changed en twee artikelen, een over strengere EU regels voor ChatGPT en een over AI chatbots die Russische propaganda citeren.
+
+In de les werkten we weer in teams aan twee hoofdvragen. Bij de vraag wie verantwoordelijk is wanneer AI propaganda als betrouwbare informatie presenteert, schreven wij de deelvragen. Hoe bepaalt AI wat betrouwbare informatie is? Uit welke bronnen haalt de AI de informatie waarmee gewerkt wordt? Wie kan er verantwoordelijk zijn? Door wie en hoe is de prompt of propaganda gemaakt? Hoeveel schade kan dit opleveren? Het andere team koos daar de onderzoeksmethodes bij.
+
+![Onze deelvragen bij de vraag wie verantwoordelijk is als AI propaganda als betrouwbare informatie presenteert](readme-images/7dec-geek-deelvragen.jpg)
+
+Bij de vraag of een machine onderscheid kan maken tussen informatie, propaganda en desinformatie was het andersom. Het andere team schreef de deelvragen en wij kozen de onderzoeksmethodes. Dat werden vooral guideline conformity analysis, literature study en expert interviews.
+
+![Onze onderzoeksmethodes bij de vraag of een machine propaganda kan herkennen](readme-images/7dec-geek-methodes.jpg)
+
 ### 4 dec - Contactformulier als pop-up achter een bolletje
 
 Ik heb de feedback van Sanne meteen doorgevoerd. Mijn contactformulier stond onderaan de pagina, nu zit het in een pop-up die opent als je op een bolletje rechtsonder klikt, precies zoals in mijn schets en praticum. In het bolletje staat nu tijdelijk zo een TK.
