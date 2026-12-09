@@ -28,6 +28,20 @@ Mijn idee is een skill tree, zoals in een game. Ik sta in het midden en daaromhe
 
 ## Learning Log
 
+### 8 dec - Practicum toegankelijkheid
+
+Voor dit practicum kreeg ik een pen van Vasilis die expres niet toegankelijk is. Die heb ik geforkt en in drie stappen gefixt. Hier staat [mijn pen](https://codepen.io/Tolga-Kece/pen/01a255f9-0c88-70ff-8ee4-3c4f00941ad5).
+
+Het grootste inzicht is dat de pagina er na het fixen bijna hetzelfde uitziet maar voor een toetsenbord en een screenreader compleet anders is. Toegankelijkheid zit dus vooral in je HTML.
+
+De links waren spans en daar kan je niet naartoe tabben, alleen een echte a met een href kan dat. Ik gaf alles een dikke roze focusrand en zette een skip link bovenaan, net als op mijn eigen site. Daarna verving ik de divs door nav, main, h1 en h2, want een div zegt een screenreader niks. Ik leerde ook dat een placeholder geen label is, hij verdwijnt zodra je typt. Elk veld zit nu in een label en de types email, tel en color geven op je telefoon het goede toetsenbord. Als laatste maakte ik de grijze tekst donkerder en de achtergrond wit, want grijs op zilver leest bijna niet.
+
+![Na de eerste Tab verschijnt de skip link linksboven](readme-images/8dec-practicum-skiplink.png)
+
+![De link home heeft de roze focusrand](readme-images/8dec-practicum-focus.png)
+
+![Het formulier met labels en fieldsets en focus op naam](readme-images/8dec-practicum-formulier.png)
+
 ### 8 dec - Toegankelijkheid van mijn site verbeterd
 
 Mijn skip link heb ik gemaakt zoals in het practicum van Vasilis. Het is de eerste link in mijn body en hij gaat naar mijn main met id main. Met body > a:first-of-type staat hij met top -5em boven het scherm en als hij focus krijgt zakt hij naar top 0. Ik gaf hem mijn eigen roze en een blauwe stippelrand.
