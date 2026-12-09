@@ -42,6 +42,8 @@ De links waren spans en daar kan je niet naartoe tabben, alleen een echte a met 
 
 ![Het formulier met labels en fieldsets en focus op naam](readme-images/8dec-practicum-formulier.png)
 
+Bronnen zijn het practicum op DLO en de startpen van Vasilis.
+
 ### 8 dec - Toegankelijkheid van mijn site verbeterd
 
 Mijn skip link heb ik gemaakt zoals in het practicum van Vasilis. Het is de eerste link in mijn body en hij gaat naar mijn main met id main. Met body > a:first-of-type staat hij met top -5em boven het scherm en als hij focus krijgt zakt hij naar top 0. Ik gaf hem mijn eigen roze en een blauwe stippelrand.
@@ -64,11 +66,13 @@ Voor hoog contrast zette ik forced-color-adjust none op mijn netwerk en mijn bol
 
 Twee dingen heb ik bewust niet opgelost. De links previous, random en next komen uit main.js van de docenten en die laat ik zoals ze zijn. Door de kop Digitaal Tuintje Webring snap je wel wat ze doen. De bolletjes die op 320 pixels van de rand vallen laat ik ook zo, want zo smal wordt een scherm bijna nooit.
 
+Bronnen zijn mijn eigen testverslagen van 7 dec en het practicum toegankelijkheid op DLO.
+
 ### 7 dec - Toegankelijkheid testen
 
 De check-out
 
- WCAG staat voor Web Content Accessibility Guidelines, dat zijn de richtlijnen van W3C voor toegankelijke websites. A11y staat voor accessibility, omdat er 11 letters tussen de a en de y zitten. De screenreader vond ik lastiger dan alleen het toetsenbord. De toetsen van VoiceOver en de rotor waren nieuw voor mij. Ik moet nog oefenen met VoiceOver bedienen, focus styles maken, hoog contrast en goede linkteksten schrijven. Rekening houden met mensen die blind zijn vind ik het lastigst. Mijn netwerk van bolletjes is een visueel idee en dat is lastig te vertalen naar een screenreader. Ik voel me soms beperkt, want voor mijn netwerk moet ik extra werk doen zodat het voor iedereen werkt. De basis werkt wel al. Onder de bolletjes zitten gewone links, de kleuren passen zich aan licht en donker aan en de animatie draait alleen als iemand reduced motion niet aan heeft.
+WCAG staat voor Web Content Accessibility Guidelines, dat zijn de richtlijnen van W3C voor toegankelijke websites. A11y staat voor accessibility, omdat er 11 letters tussen de a en de y zitten. De screenreader vond ik lastiger dan alleen het toetsenbord. De toetsen van VoiceOver en de rotor waren nieuw voor mij. Ik moet nog oefenen met VoiceOver bedienen, focus styles maken, hoog contrast en goede linkteksten schrijven. Rekening houden met mensen die blind zijn vind ik het lastigst. Mijn netwerk van bolletjes is een visueel idee en dat is lastig te vertalen naar een screenreader. Ik voel me soms beperkt, want voor mijn netwerk moet ik extra werk doen zodat het voor iedereen werkt. De basis werkt wel al. Onder de bolletjes zitten gewone links, de kleuren passen zich aan licht en donker aan en de animatie draait alleen als iemand reduced motion niet aan heeft.
 
 De derde test deed ik met de WCAG checklist. De punten over plaatjes, video en audio sloeg ik over want die heb ik niet op mijn site.
 
@@ -134,6 +138,8 @@ In de pop-up zegt VoiceOver bij het eerste veld Naam, vereist, bewerk tekst. Mij
 
 Goed zijn mijn koppen, de namen van mijn links en knoppen en het formulier in de pop-up. Nog niet goed zijn de Engelse links van de webring, de twee navigaties zonder naam en dat TK niet in de naam van het bolletje staat.
 
+Bronnen zijn de workshop op DLO en de WCAG checklist van The A11y Project die er als pdf bij staat.
+
 ### 7 dec - Bi-weekly geek 2
 
 Het onderwerp was het web en de wet. Ter voorbereiding heb ik gekeken wat er als huiswerk stond. Dat waren de video The Internet Just Changed en twee artikelen, een over strengere EU regels voor ChatGPT en een over AI chatbots die Russische propaganda citeren.
@@ -144,7 +150,9 @@ In de les werkten we weer in teams aan twee hoofdvragen. Bij de vraag wie verant
 
 Bij de vraag of een machine onderscheid kan maken tussen informatie, propaganda en desinformatie was het andersom. Het andere team schreef de deelvragen en wij kozen de onderzoeksmethodes. Dat werden vooral guideline conformity analysis, literature study en expert interviews.
 
-![Onze onderzoeksmethodes bij de vraag of een machine propaganda kan herkennen](readme-images/7dec-geek-methodes.jpg)
+![Onze onderzoeksmethodes bij de vraag of een machine propaganda kan herkennen](readme-images/7dec-geek-methodes.jpg)Contactformulier als pop-up achter een bolletje.
+
+Bronnen zijn de geek op DLO, de video The Internet Just Changed en de twee artikelen van het huiswerk.
 
 ### 4 dec - Contactformulier als pop-up achter een bolletje
 
@@ -155,6 +163,8 @@ Het bolletje is een button met commandfor en command. Die wijzen naar mijn dialo
 Voor de vormgeving gebruikte ik ook wat ik in het practicum oefende. Het bolletje hangt met position fixed rechtsonder, het kruisje staat met position absolute rechtsboven in de pop-up en de pop-up zelf heeft dezelfde paarse rand en ronde hoeken als mijn kaartjes. De backdrop is mijn donkere achtergrondkleur met twee tekens erachter die hem doorzichtig maken, plus een blur. Met html has en overflow clip kan de pagina niet meer scrollen zolang de pop-up open staat. De animatie komt uit oefening 3, de pop-up groeit vanuit de hoek van het bolletje door transform-origin en de backdrop fadet mee en dat alles alleen als Verminder beweging uit staat.
 
 De zin over je gegevens laten verwijderen staat niet meer los onder het formulier maar onder een eigen kopje Privacy in mijn footer, dat was ook feedback van Sanne.
+
+Bronnen zijn het practicum position en dialogs op DLO en de tip van Sanne uit het voortgangsgesprek.
 
 ### 4 dec - Practicum position en dialogs
 
