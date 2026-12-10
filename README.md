@@ -28,6 +28,14 @@ Mijn idee is een skill tree, zoals in een game. Ik sta in het midden en daaromhe
 
 ## Learning Log
 
+### 9 dec - Mijn map opgeruimd
+
+Het huiswerk voor vrijdag was mijn map opruimen. Eerst heb ik het lettertype Comic Relief weggehaald, want dat gebruikte ik niet meer. Mijn twee andere lettertypes hadden lange namen met hoofdletters, dus die heten nu bungee.ttf en rubik.ttf. In normal.css heb ik de paden naar de nieuwe namen aangepast. Daarna heb ik de map niet-gebruikt uit mijn visual research weggehaald, met zeven foto's die ik nergens gebruik.
+
+Bij vijf stukken in mijn log stond nog niet welke bronnen ik gebruikte. Die heb ik er nu onder gezet.
+
+Bronnen zijn het huiswerk voor vrijdag op DLO.
+
 ### 8 dec - Practicum toegankelijkheid
 
 Voor dit practicum kreeg ik een pen van Vasilis die expres niet toegankelijk is. Die heb ik geforkt en in drie stappen gefixt. Hier staat [mijn pen](https://codepen.io/Tolga-Kece/pen/01a255f9-0c88-70ff-8ee4-3c4f00941ad5).
