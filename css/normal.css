@@ -319,14 +319,16 @@ textarea:hover {
   border-color: var(--roze);
 }
 
-/* valid: zodra een hokje goed is ingevuld wordt de rand groen */
-input:valid,
+/* valid: zodra een hokje goed is ingevuld wordt de rand groen
+   not placeholder-shown betekent dat de voorbeeldtekst weg is dus dat er echt iets in staat
+   zo blijft het naamveld paars als het leeg is ook al mag dat */
+input:not(:placeholder-shown):valid,
 textarea:valid {
   border-color: var(--groen);
 }
 
 /* een goed ingevuld veld houdt ook bij focus zijn groene kleur in plaats van roze */
-input:valid:focus,
+input:not(:placeholder-shown):valid:focus,
 textarea:valid:focus {
   outline-color: var(--groen);
 }
@@ -335,8 +337,9 @@ textarea:valid:focus {
    has met de plus pakt het label waar direct een goed ingevuld veld naast staat
    ::after plakt een stukje nepinhoud aan het einde van dat label
    en content zegt wat dat stukje is
-   het vinkje staat dus niet in mijn html de css tekent hem erbij */
-label:has(+ input:valid)::after,
+   het vinkje staat dus niet in mijn html de css tekent hem erbij
+   met not placeholder-shown krijgt een leeg naamveld geen vinkje */
+label:has(+ input:not(:placeholder-shown):valid)::after,
 label:has(+ textarea:valid)::after {
   content: " ✓";
   color: var(--groen);
