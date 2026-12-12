@@ -292,7 +292,8 @@
           X
         </button>
         <p>Stuur me een vraag of een reactie op een bolletje.</p>
-        <!-- vanaf hier mijn eigen contactformulier van eerst niks aan veranderd
+        <!-- vanaf hier mijn eigen contactformulier van eerst
+             naam is niet meer verplicht want om te antwoorden heb ik alleen je mail nodig
              web3forms.com stuurt het bericht door naar mijn mail -->
         <form action="https://api.web3forms.com/submit" method="POST">
           <input
@@ -300,8 +301,8 @@
             name="access_key"
             value="1d96d2ac-0557-4c18-98e1-bff1d57e45a8"
           />
-          <label for="naam">Naam</label>
-          <input type="text" name="name" id="naam" required />
+          <label for="naam">Naam (mag leeg)</label>
+          <input type="text" name="name" id="naam" />
           <label for="email">E-mail</label>
           <input type="email" name="email" id="email" required />
           <label for="bericht">Bericht</label>
