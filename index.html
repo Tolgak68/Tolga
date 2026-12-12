@@ -294,12 +294,18 @@
         <p>Stuur me een vraag of een reactie op een bolletje.</p>
         <!-- vanaf hier mijn eigen contactformulier van eerst
              naam is niet meer verplicht want om te antwoorden heb ik alleen je mail nodig
-             web3forms.com stuurt het bericht door naar mijn mail -->
+             web3forms.com stuurt het bericht door naar mijn mail
+             als het gelukt is stuurt redirect je door naar mijn bedankt pagina -->
         <form action="https://api.web3forms.com/submit" method="POST">
           <input
             type="hidden"
             name="access_key"
             value="1d96d2ac-0557-4c18-98e1-bff1d57e45a8"
+          />
+          <input
+            type="hidden"
+            name="redirect"
+            value="https://tolgakece.nl/bedankt.html"
           />
           <label for="naam">Naam (mag leeg)</label>
           <input
