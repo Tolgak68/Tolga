@@ -364,6 +364,12 @@ form:valid button {
   background: var(--groen);
 }
 
+/* active is het moment dat je de knop indrukt dan wordt hij kleiner zodat je voelt dat je klikt
+   door 0.9 aan te passen verander ik hoe klein de knop wordt */
+form button:active {
+  scale: 0.9;
+}
+
 /**************************
 * MARK: Netwerk
 **************************/
