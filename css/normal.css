@@ -10,8 +10,8 @@
 }
 
 @font-face {
-  font-family: "Rubik";
-  src: url(../fonts/rubik.ttf);
+  font-family: "Press Start 2P";
+  src: url(../fonts/press-start-2p.ttf);
   font-weight: 400;
   font-style: normal;
 }
@@ -478,7 +478,10 @@ form button:active {
    top 100% zet hem eronder en translate schuift hem half terug
    zodat hij precies in het midden staat
    white-space nowrap houdt de naam op een regel
-   de achtergrond erachter zorgt dat er geen streepje door de naam loopt */
+   de achtergrond erachter zorgt dat er geen streepje door de naam loopt
+   de namen staan in pixel zoals in een game
+   pixel is een brede letter daarom is hij kleiner
+   door 0.6em aan te passen verander ik hoe groot de namen zijn */
 .tak > a span {
   position: absolute;
   top: 100%;
@@ -487,8 +490,8 @@ form button:active {
   white-space: nowrap;
   padding: 0 0.3em;
   background: var(--achtergrond);
-  font-family: "Rubik", system-ui;
-  font-size: 0.9em;
+  font-family: "Press Start 2P", system-ui;
+  font-size: 0.6em;
 }
 
 /* het kleine blauwe bolletje van een verhaal */
