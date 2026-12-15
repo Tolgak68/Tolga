@@ -1,0 +1,10 @@
+/* MARK: fonts */
+@font-face {
+  font-family: "Seraphs";
+  /* hier stond een komma in plaats van een puntkomma daardoor laadde seraphs niet */
+  src: url("font/SeraphsVF.woff2") format("woff2"); /* Modern Browsers */
+}
+/* MARK: items */
+body {
+  font-family: "Seraphs";
+}
