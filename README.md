@@ -28,6 +28,24 @@ Mijn idee is een skill tree, zoals in een game. Ik sta in het midden en daaromhe
 
 ## Learning Log
 
+### 13 dec - Mijn stijl zoeken met echte sites
+
+Sanne zei in mijn voortgangsgesprekken van 4 en 11 dec dat mijn site nog niet echt bij mij past. Ik weet zelf vaak niet wat ik mooi vind wel wat ik niet mooi vind. Daarom koos ik in rondes met ja en nee. Losse kleurcombinaties zeiden mij niks dus ik begon met echte sites.
+
+Ik bekeek vijftien sites die ik nog niet kende uit vijf galerijen. Tien vond ik goed en vijf niet.
+
+![Vijftien sites en groen vond ik goed en rood niet](readme-images/13dec-stijl-ronde2-wel-en-niet.jpg)
+
+Daarna streepte ik weg. Eerst gingen Fine Acts, Otto Objects, Red Collar en Soft Labor eruit en daarna Goalkeeper, P.O.R.T. en Latente Light. Mijn top drie is Two26 Studio, Sweet Tape en Hot Lunch. Ze hebben alle drie enorme dikke koppen, één felle kleur, een grappige tekst en één ding waar je meteen naar kijkt.
+
+![Na de eerste ronde wegstrepen bleven zes sites over](readme-images/13dec-stijl-ronde3-weg-en-over.jpg)
+
+![Mijn top drie Two26 Studio, Sweet Tape en Hot Lunch](readme-images/13dec-stijl-ronde4-top3.jpg)
+
+Dit zijn screenshots van de sites zelf.
+
+Bronnen zijn de galerijen [Awwwards](https://www.awwwards.com), [Siteinspire](https://www.siteinspire.com), [One Page Love](https://onepagelove.com), [CSS Design Awards](https://www.cssdesignawards.com) en [Hoverstat.es](https://hoverstat.es). De vijftien sites zijn [Fine Acts](https://fineacts.co), [Two26 Studio](https://two26.studio), [Sweet Tape](https://sweet-tape.com), [Dazed 100 MENA](https://dazed100.dazed.me), [Stripe Press](https://stripe.press), [Hot Lunch](https://hotlunch.co), [Kyrylo Orlov](https://www.kyryloorlov.com), [Goalkeeper](https://www.heygoalkeeper.in), [P.O.R.T.](https://portresearch.co), [Otto Objects](https://ottoobjects.com), [Red Collar](https://redcollar.co), [Latente Light](https://latentelight.com), [Soft Labor](https://www.softlabor.biz), [Tiger Dingsun](https://tiger.exposed) en [Muda](https://muda.co).
+
 ### 12 dec - Mijn formulier menselijker gemaakt
 
 Sanne vond dat mijn contactformulier menselijker kon en dat je beter moet zien dat je bericht verstuurd wordt. Dat heb ik in vier stappen gedaan, zonder JavaScript.
