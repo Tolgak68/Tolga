@@ -28,6 +28,22 @@ Mijn idee is een skill tree, zoals in een game. Ik sta in het midden en daaromhe
 
 ## Learning Log
 
+### 15 dec - Mijn songtekst in code
+
+Ik maakte nog acht schetsen bij de twee uit de les, zodat ik er tien had. Ik lette op ritme en op wat de meeste aandacht krijgt. Bij de trap maakte ik de woorden ook steeds kleiner.
+
+![Mijn tien schetsen van Let It Happen en 1 en 2 maakte ik in de les](readme-images/15dec-songtekst-10-schetsen.jpg)
+
+Dit zijn foto's van mijn eigen schetsen.
+
+Ik koos schets 2, omdat daar ritme, contrast en counterpoint in zitten. Een woord springt op en neer, een ander woord golft, één regel is veel groter dan de rest en de laatste regel staat in twee kolommen.
+
+Ik bouwde hem in een nieuwe map songtekst met de html en css van Let It Happen uit songs.zip. In de css van de docent stond een komma in plaats van een puntkomma, daardoor laadde Seraphs niet. Daarna deelde ik de tekst in met h1, p en em en maakte ik de regel in de em drie keer zo groot. Voor het ritme zette ik elke letter van twee woorden in een eigen span, zodat ik met nth-child en vertical-align letters omhoog en omlaag kon schuiven. Een span per letter en vertical-align waren nieuw voor mij. De laatste regel zette ik met grid in twee kolommen. Eerst stonden de woorden in de verkeerde kolom, omdat ik de spans meteen weer had dichtgedaan en ze dus leeg waren. Als laatste schreef ik bij alles uitgebreide notities, zodat ik mijn code kan uitleggen. Mijn songtekst staat op [tolgakece.nl/songtekst](https://tolgakece.nl/songtekst/).
+
+Wat ik nog niet in css kon maken is dat de grote regel ook op een breed scherm over drie regels loopt, zoals in mijn schets. Ook ziet alle tekst er dik uit, omdat Seraphs een variabel font is en ik nog niet weet hoe ik de dikte instel. Dat leer ik woensdag.
+
+Bronnen zijn de opdracht en songs.zip op DLO.
+
 ### 15 dec - Mijn kleuren gevonden
 
 Daarna zocht ik kleuren die bij mij passen. Eerst zag ik mijn site in de felle kleuren van de voorbeeldsites, maar dat waren gewoon hun kleuren en dat wilde ik niet. Toen zag ik mijn site in twaalf kleurcombinaties uit het boek A Dictionary of Color Combinations van Sanzo Wada uit 1933. Die vond ik allemaal niks.
@@ -36,7 +52,7 @@ Daarna zocht ik kleuren die bij mij passen. Eerst zag ik mijn site in de felle k
 
 ![Mijn site in de andere zes kleurcombinaties van Sanzo Wada](readme-images/14dec-stijl-kleur-wada-7-tot-12.jpg)
 
-Dit zijn screenshots van een kopie van mijn site met de kleuren uit het boek van Sanzo Wada. 
+Dit zijn screenshots van een kopie van mijn site met de kleuren uit het boek van Sanzo Wada.
 
 Toen ging ik zelf zoeken. Op Pinterest vond ik drie kleurpaletten die ik mooi vond en op Coolors nog een. In mijn kledingkast zag ik vooral zwart, beige, groen, donkerblauw en grijs. Mijn site in zes sets met die kleuren vond ik te pastelachtig en niet pakkend en professioneel.
 
@@ -132,7 +148,7 @@ Vrijdag had ik weer een voortgangsgesprek met Sanne. Mijn ontwerpproces, mijzelf
 
 Voor mijn site gaf Sanne drie punten. Mijn contactformulier kan menselijker en je moet beter zien dat je bericht verstuurd wordt. Mijn site mag meer bij mij passen. En de toegankelijkheid kan ik nog wat bijschaven. Voor mezelf zei Sanne dat ik vaker in de les moet zijn en vaker om feedback moet vragen.
 
-Met het formulier ben ik meteen begonnen en daarna met mijn stijl. 
+Met het formulier ben ik meteen begonnen en daarna met mijn stijl.
 
 Bronnen zijn het voortgangsgesprek en de feedback van Sanne op DLO.
 
