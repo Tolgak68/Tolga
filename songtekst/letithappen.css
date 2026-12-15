@@ -38,3 +38,22 @@ main em {
 .golf span:nth-child(4) {
   vertical-align: -0.4em;
 }
+
+/* de laatste regel staat in twee kolommen zoals bij counterpoint uit mijn tekst */
+.kolommen {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  margin-top: 1em;
+}
+
+/* min-content maakt elk deel zo smal als het langste woord daardoor komen de woorden onder elkaar */
+.kolommen span {
+  width: min-content;
+}
+
+/* het tweede deel staat rechts en iets lager net als in mijn schets */
+.kolommen span:nth-child(2) {
+  justify-self: end;
+  text-align: right;
+  margin-top: 1em;
+}
