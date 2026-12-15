@@ -36,7 +36,7 @@ Daarna zocht ik kleuren die bij mij passen. Eerst zag ik mijn site in de felle k
 
 ![Mijn site in de andere zes kleurcombinaties van Sanzo Wada](readme-images/14dec-stijl-kleur-wada-7-tot-12.jpg)
 
-Dit zijn screenshots van een kopie van mijn site met de kleuren uit het boek van Sanzo Wada.
+Dit zijn screenshots van een kopie van mijn site met de kleuren uit het boek van Sanzo Wada. 
 
 Toen ging ik zelf zoeken. Op Pinterest vond ik drie kleurpaletten die ik mooi vond en op Coolors nog een. In mijn kledingkast zag ik vooral zwart, beige, groen, donkerblauw en grijs. Mijn site in zes sets met die kleuren vond ik te pastelachtig en niet pakkend en professioneel.
 
@@ -59,6 +59,20 @@ Ik zag mijn netwerk in navy en crème en in zwart en gebroken wit. Ik vond ze al
 Dit zijn screenshots van mijn eigen site op 14 en 15 december.
 
 Bronnen zijn de feedback van Sanne op DLO, [het boek van Sanzo Wada op GitHub](https://github.com/mattdesl/dictionary-of-colour-combinations), [Pinterest](https://www.pinterest.com), [het palet op Coolors](https://coolors.co/780000-c1121f-fdf0d5-003049-669bbc) en de [Sites of the Day van Awwwards](https://www.awwwards.com/websites/sites_of_the_day/).
+
+### 14 dec - Sprint 3 begonnen met mijn songtekst
+
+Maandag begon sprint 3. In deze sprint maak ik een eigen vormgeving van een songtekst alleen met letters. Ik mag alleen het lettertype Seraphs gebruiken en nog geen kleur, vorm of beeld.
+
+In de les lazen we in expertgroepen teksten over typografie. Mijn groep had de tekst over counterpoint en two strong vertical lines. Ik onderstreepte wat ik belangrijk vond, maakte notities en schreef zinnetjes op om de tekst samen te vatten voor de anderen. Ik koos het nummer Let It Happen van Tame Impala en maakte in de les al twee snelle schetsen.
+
+De check-out
+
+Kerning is de ruimte tussen twee letters en tracking de ruimte tussen alle letters. Leading is de ruimte tussen regels. Flush-left, flush-right, centered en justified zijn manieren om tekst uit te lijnen, links, rechts, in het midden of aan beide kanten recht. Indent laat de eerste regel naar binnen beginnen en outdent laat hem uitsteken. Een modular scale is een rij lettergroottes die steeds keer hetzelfde getal groter worden. Movable type zijn losse letters waarmee vroeger gedrukt werd. Het focus punt is waar je oog als eerste kijkt. Contrast maak je met verschil in bijvoorbeeld grootte, dikte, vorm, richting en kleur. Spatial tension is de spanning als dingen dicht bij elkaar of bij de rand staan.
+
+Mijn ideale regellengte is ongeveer 65 tekens, want dan raakt je oog de volgende regel niet kwijt. Als ik maar één variabele had voor hiërarchie koos ik grootte, omdat je dat meteen ziet.
+
+Bronnen zijn de teksten van samen lezen op DLO, Better Web Typography for a Better Web van Matej Latin, Creating a modular typography scale with CSS van DEV Community, Rhythm and Tension uit Typographic Web Design, Respect Thy Typography van Smashing Magazine en hoofdstuk 4 uit Design Elements Typography Fundamentals.
 
 ### 14 dec - Mijn letters gekozen
 
