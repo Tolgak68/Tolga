@@ -16,19 +16,29 @@
       <p>Tame Impala</p>
     </header>
     <main>
-      <!-- het stuk uit mijn schets 2 -->
+      <!-- het stuk uit mijn schets 2
+           elke regel van de songtekst staat in een eigen p -->
+      <!-- springen is de class waarmee mijn css deze regel vindt
+           elke letter van running staat in een eigen span zodat de css elke letter apart kan pakken
+           een span betekent zelf niks het is alleen een haakje voor de css
+           de spans staan zonder spatie tegen elkaar anders valt het woord uit elkaar
+           daarom zet prettier de > soms op de volgende regel -->
       <p class="springen">
         All this <span>r</span><span>u</span><span>n</span><span>n</span
         ><span>i</span><span>n</span><span>g</span> around
       </p>
       <p>Tryin' to cover my shadow</p>
+      <!-- bij notion werkt het net zo maar dan met de class golf -->
       <p class="golf">
         A <span>n</span><span>o</span><span>t</span><span>i</span><span>o</span
         ><span>n</span> growing inside
       </p>
-      <!-- em omdat deze regel de meeste nadruk krijgt -->
+      <!-- em omdat deze regel de meeste nadruk krijgt
+           em zegt in de html dat iets nadruk heeft en mijn css maakt hem groot -->
       <p><em>Now all the others seem shallow</em></p>
       <p>All this running around</p>
+      <!-- de laatste regel is in twee stukken geknipt met twee spans
+           zo kan mijn css het eerste stuk links zetten en het tweede stuk rechts -->
       <p class="kolommen">
         <span>Bearing down</span> <span>on my shoulders</span>
       </p>

@@ -1,34 +1,67 @@
-/* MARK: fonts */
+/**************************
+* MARK: Fonts
+**************************/
+
+/* hier geef ik seraphs een naam zodat ik hem verderop in font-family kan gebruiken
+   src zegt waar het bestand staat en format woff2 zegt wat voor soort bestand het is */
 @font-face {
   font-family: "Seraphs";
   /* hier stond een komma in plaats van een puntkomma daardoor laadde seraphs niet */
   src: url("font/SeraphsVF.woff2") format("woff2"); /* Modern Browsers */
 }
-/* MARK: items */
+
+/**************************
+* MARK: Basis
+**************************/
+
+/* alle tekst op mijn pagina krijgt seraphs want alles in body neemt de letter over
+   er staat geen reserveletter achter dus als seraphs niet laadt pakt de browser zijn eigen standaardletter
+   dat zag ik toen de komma nog fout stond */
 body {
   font-family: "Seraphs";
 }
 
-/* de regels staan dicht op elkaar net als in mijn schets */
+/* de regels staan dicht op elkaar net als in mijn schets
+   een p krijgt van de browser witruimte erboven en eronder en margin 0 haalt die weg
+   door main ervoor geldt dit alleen voor de songtekst en niet voor tame impala in mijn header */
 main p {
   margin: 0;
 }
 
+/**************************
+* MARK: Contrast
+**************************/
+
 /* de regel met de meeste nadruk wordt veel groter zo krijg je contrast in grootte
-   font-style normal want in mijn schets staat hij rechtop */
+   em in mijn html zegt dat deze regel nadruk heeft en hier bepaal ik hoe dat eruitziet
+   3em is 3 keer zo groot als de rest door 3em aan te passen verander ik hoe groot de regel wordt
+   font-style normal want in mijn schets staat hij rechtop en de browser maakt een em normaal schuin
+   line-height 1 maakt de regelafstand net zo hoog als de letter
+   zo blijven de regels dicht op elkaar als de grote regel over meerdere regels loopt */
 main em {
   font-size: 3em;
   font-style: normal;
   line-height: 1;
 }
 
+/**************************
+* MARK: Ritme
+**************************/
+
 /* de letters van running springen op en neer zoals in mijn schets
-   odd betekent de 1e 3e 5e en 7e letter */
+   springen is de class van die regel in mijn html en daar staat elke letter in een eigen span
+   nth-child telt de spans in die regel en odd betekent de 1e 3e 5e en 7e letter
+   vertical-align schuift een letter omhoog of omlaag terwijl hij in het woord blijft staan
+   door 0.4em aan te passen verander ik hoe hoog de letters springen */
 .springen span:nth-child(odd) {
   vertical-align: 0.4em;
 }
 
-/* de letters van notion zakken als een golf naar beneden en weer omhoog */
+/* de letters van notion zakken als een golf naar beneden en weer omhoog
+   de 1e en 6e letter blijven op de regel
+   de 2e en 5e zakken een beetje en de 3e en 4e zakken het meest
+   een min bij vertical-align is naar beneden en een plus is naar boven
+   de komma tussen twee selectors betekent dat ze allebei dezelfde regel krijgen */
 .golf span:nth-child(2),
 .golf span:nth-child(5) {
   vertical-align: -0.2em;
@@ -39,19 +72,32 @@ main em {
   vertical-align: -0.4em;
 }
 
-/* de laatste regel staat in twee kolommen zoals bij counterpoint uit mijn tekst */
+/**************************
+* MARK: Counterpoint
+**************************/
+
+/* de laatste regel staat in twee kolommen zoals bij counterpoint uit mijn tekst
+   display grid maakt van de p een raster en de twee spans worden de twee vakken
+   1fr 1fr maakt twee kolommen die even breed zijn want fr betekent een deel van de ruimte
+   door 1fr 1fr aan te passen verander ik hoe breed de kolommen zijn
+   margin-top zet de laatste regel een stukje los van de rest */
 .kolommen {
   display: grid;
   grid-template-columns: 1fr 1fr;
   margin-top: 1em;
 }
 
-/* min-content maakt elk deel zo smal als het langste woord daardoor komen de woorden onder elkaar */
+/* min-content maakt elk deel zo smal als het langste woord daardoor komen de woorden onder elkaar
+   zonder deze regel staan de woorden naast elkaar op een regel */
 .kolommen span {
   width: min-content;
 }
 
-/* het tweede deel staat rechts en iets lager net als in mijn schets */
+/* het tweede deel staat rechts en iets lager net als in mijn schets
+   justify-self end zet de span tegen de rechterkant van zijn kolom
+   text-align right zet de woorden in de span ook rechts
+   zo heb je links een rechte lijn en rechts een rechte lijn
+   margin-top 1em zet het tweede deel iets lager dan het eerste */
 .kolommen span:nth-child(2) {
   justify-self: end;
   text-align: right;
