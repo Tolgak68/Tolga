@@ -28,6 +28,26 @@ Mijn idee is een skill tree, zoals in een game. Ik sta in het midden en daaromhe
 
 ## Learning Log
 
+### 12 dec - Mijn formulier menselijker gemaakt
+
+Sanne vond dat mijn contactformulier menselijker kon en dat je beter moet zien dat je bericht verstuurd wordt. Dat heb ik in vier stappen gedaan, zonder JavaScript.
+
+Eerst maakte ik naam niet meer verplicht, want om te antwoorden heb ik alleen je mail nodig. Bij het label staat nu Naam (mag leeg). Daarna zorgde ik dat een leeg naamveld niet meer groen wordt. Voor de browser is een leeg veld dat niet verplicht is goed ingevuld, dus het werd meteen groen met een vinkje. Ik gaf het veld een placeholder en zette input:not(:placeholder-shown):valid in mijn css. Nu wordt het alleen groen als je echt iets typt. Placeholder-shown en not waren nieuw voor mij.
+
+Mijn verstuurknop wordt nu kleiner als je hem indrukt, met form button:active en scale 0.9. Zo voel je dat je klikt. Als laatste maakte ik een bedankpagina. In mijn formulier staat een verborgen input met de naam redirect, zodat Web3Forms je na het versturen naar bedankt.html stuurt. Sanne zei dat die pagina niet mooi hoeft te zijn, dus hij heeft bewust geen css.
+
+Bronnen zijn de feedback van Sanne op DLO en [Web3Forms](https://web3forms.com).
+
+### 11 dec - Voortgangsgesprek met Sanne
+
+Vrijdag had ik weer een voortgangsgesprek met Sanne. Mijn ontwerpproces, mijzelf als professional en mijn website staan op voldoende. De randvoorwaarden staan nog op nog niet voldoende, al gaat het goed. Daarvoor moet ik nog oefenen met een screenreader en met mijn toetsenbord en daar twee spiekbriefjes van maken.
+
+Voor mijn site gaf Sanne drie punten. Mijn contactformulier kan menselijker en je moet beter zien dat je bericht verstuurd wordt. Mijn site mag meer bij mij passen. En de toegankelijkheid kan ik nog wat bijschaven. Voor mezelf zei Sanne dat ik vaker in de les moet zijn en vaker om feedback moet vragen.
+
+Met het formulier ben ik meteen begonnen en daarna met mijn stijl. 
+
+Bronnen zijn het voortgangsgesprek en de feedback van Sanne op DLO.
+
 ### 9 dec - Mijn map opgeruimd
 
 Het huiswerk voor vrijdag was mijn map opruimen. Eerst heb ik het lettertype Comic Relief weggehaald, want dat gebruikte ik niet meer. Mijn twee andere lettertypes hadden lange namen met hoofdletters, dus die heten nu bungee.ttf en rubik.ttf. In normal.css heb ik de paden naar de nieuwe namen aangepast. Daarna heb ik de map niet-gebruikt uit mijn visual research weggehaald, met zeven foto's die ik nergens gebruik.
