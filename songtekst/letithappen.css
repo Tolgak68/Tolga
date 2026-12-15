@@ -21,3 +21,20 @@ main em {
   font-style: normal;
   line-height: 1;
 }
+
+/* de letters van running springen op en neer zoals in mijn schets
+   odd betekent de 1e 3e 5e en 7e letter */
+.springen span:nth-child(odd) {
+  vertical-align: 0.4em;
+}
+
+/* de letters van notion zakken als een golf naar beneden en weer omhoog */
+.golf span:nth-child(2),
+.golf span:nth-child(5) {
+  vertical-align: -0.2em;
+}
+
+.golf span:nth-child(3),
+.golf span:nth-child(4) {
+  vertical-align: -0.4em;
+}
