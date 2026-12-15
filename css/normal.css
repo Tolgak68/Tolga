@@ -33,12 +33,15 @@ html {
      de meta in mijn html zegt hetzelfde dus een van de twee is genoeg */
   color-scheme: light dark;
 
-  /* kleuren uit mijn mini style guide, eerst licht dan donker */
-  --achtergrond: light-dark(#f7f4fb, #15111f);
-  --tekst: light-dark(#1e1a2b, #f3effa);
-  --blauw: light-dark(#2f45c8, #5b7cff);
-  --roze: light-dark(#c2185b, #ff5fa8);
-  --paars: light-dark(#6b3fb8, #a77bff);
+  /* mijn twee kleuren navy en creme uit mijn eigen voorbeeld en mijn kledingkast
+     eerst licht dan donker
+     blauw roze en paars zijn nu ook navy of creme zodat mijn site maar twee kleuren heeft zoals op awwwards
+     groen blijft voor het formulier zodat je ziet dat je iets goed hebt ingevuld */
+  --achtergrond: light-dark(#fbf4e6, #1c2440);
+  --tekst: light-dark(#1c2440, #fbf4e6);
+  --blauw: light-dark(#1c2440, #fbf4e6);
+  --roze: light-dark(#1c2440, #fbf4e6);
+  --paars: light-dark(#1c2440, #fbf4e6);
   --groen: light-dark(#1b7a3d, #4ade80);
 }
 
