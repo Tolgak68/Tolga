@@ -28,6 +28,38 @@ Mijn idee is een skill tree, zoals in een game. Ik sta in het midden en daaromhe
 
 ## Learning Log
 
+### 15 dec - Mijn kleuren gevonden
+
+Daarna zocht ik kleuren die bij mij passen. Eerst zag ik mijn site in de felle kleuren van de voorbeeldsites, maar dat waren gewoon hun kleuren en dat wilde ik niet. Toen zag ik mijn site in twaalf kleurcombinaties uit het boek A Dictionary of Color Combinations van Sanzo Wada uit 1933. Die vond ik allemaal niks.
+
+![Mijn site in zes kleurcombinaties van Sanzo Wada in licht en donker](readme-images/14dec-stijl-kleur-wada-1-tot-6.jpg)
+
+![Mijn site in de andere zes kleurcombinaties van Sanzo Wada](readme-images/14dec-stijl-kleur-wada-7-tot-12.jpg)
+
+Dit zijn screenshots van een kopie van mijn site met de kleuren uit het boek van Sanzo Wada.
+
+Toen ging ik zelf zoeken. Op Pinterest vond ik drie kleurpaletten die ik mooi vond en op Coolors nog een. In mijn kledingkast zag ik vooral zwart, beige, groen, donkerblauw en grijs. Mijn site in zes sets met die kleuren vond ik te pastelachtig en niet pakkend en professioneel.
+
+![Mijn site in drie sets met kleuren uit mijn eigen voorbeelden](readme-images/15dec-stijl-kleur-eigen-voorbeelden-1-tot-3.jpg)
+
+![Mijn site in drie sets met kleuren uit mijn kledingkast en mijn voorbeelden](readme-images/15dec-stijl-kleur-eigen-voorbeelden-4-tot-6.jpg)
+
+Voorbeeld 1, 2 en 3 vond ik op Pinterest en voorbeeld 2 is gemaakt door @storiesgid. Voorbeeld 4 is een palet op Coolors. De kleuren uit mijn kast komen van mijn eigen foto's.
+
+Awwwards past meer bij de richting die ik wil, dus daar keek ik naar kleurgebruik, contrast en compositie. Van de twaalf Sites of the Day van 4 tot en met 15 december koos ik [The Content Architecture](https://www.awwwards.com/sites/the-content-architecture), [premotio](https://www.awwwards.com/sites/premotio) en [Monet 100](https://www.awwwards.com/sites/monet-100). Awwwards noemt bij elke site maar twee kleuren. Mijn drie hebben allemaal een lichte kleur en een heel donkere en geen felle kleur. Monet 100 heeft bijna dezelfde crème en navy als mijn voorbeeld 2. Wat die sites anders doen is de compositie, met één groot ding waar je naar kijkt, veel witruimte en grote letters.
+
+![De twaalf Sites of the Day van Awwwards en mijn drie zijn groen](readme-images/15dec-stijl-kleur-awwwards-wel-en-niet.jpg)
+
+Dit zijn screenshots van de pagina's op Awwwards van 15 december.
+
+Ik zag mijn netwerk in navy en crème en in zwart en gebroken wit. Ik vond ze allebei goed en koos navy en crème, omdat die kleuren uit mijn eigen voorbeeld en mijn kledingkast komen. In normal.css zijn mijn achtergrond en tekst nu #fbf4e6 en #1c2440. Blauw, roze en paars zijn ook navy of crème, zodat mijn site maar twee kleuren heeft. Groen blijft voor mijn formulier. Navy op crème heeft een contrast van 13,9 op 1.
+
+![Mijn site voor en na de nieuwe kleuren in licht en donker](readme-images/15dec-stijl-kleur-voor-en-na.jpg)
+
+Dit zijn screenshots van mijn eigen site op 14 en 15 december.
+
+Bronnen zijn de feedback van Sanne op DLO, [het boek van Sanzo Wada op GitHub](https://github.com/mattdesl/dictionary-of-colour-combinations), [Pinterest](https://www.pinterest.com), [het palet op Coolors](https://coolors.co/780000-c1121f-fdf0d5-003049-669bbc) en de [Sites of the Day van Awwwards](https://www.awwwards.com/websites/sites_of_the_day/).
+
 ### 14 dec - Mijn letters gekozen
 
 Mijn top drie sites hebben allemaal enorme dikke koppen. Daarom keek ik op Google Fonts naar twaalf dikke lettertypes met mijn naam als voorbeeldtekst. Zeven vond ik goed.
