@@ -8,3 +8,16 @@
 body {
   font-family: "Seraphs";
 }
+
+/* de regels staan dicht op elkaar net als in mijn schets */
+main p {
+  margin: 0;
+}
+
+/* de regel met de meeste nadruk wordt veel groter zo krijg je contrast in grootte
+   font-style normal want in mijn schets staat hij rechtop */
+main em {
+  font-size: 3em;
+  font-style: normal;
+  line-height: 1;
+}
