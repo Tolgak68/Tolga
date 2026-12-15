@@ -28,6 +28,30 @@ Mijn idee is een skill tree, zoals in een game. Ik sta in het midden en daaromhe
 
 ## Learning Log
 
+### 14 dec - Mijn letters gekozen
+
+Mijn top drie sites hebben allemaal enorme dikke koppen. Daarom keek ik op Google Fonts naar twaalf dikke lettertypes met mijn naam als voorbeeldtekst. Zeven vond ik goed.
+
+![Twaalf dikke lettertypes en groen vond ik goed en rood niet](readme-images/14dec-stijl-letters-wel-en-niet.jpg)
+
+Bij het wegstrepen kon ik er maar één weg doen, Rammetto One. De andere zes leken allemaal op elkaar. Daarom keek ik ook naar twaalf compleet andere stijlen, zoals pixel, handschrift, typemachine en gotisch. Daarvan vond ik Press Start 2P, Fraunces, Nunito en Orbitron goed.
+
+![Na het wegstrepen bleven zes dikke lettertypes over](readme-images/14dec-stijl-letters-ronde2-weg-en-over.jpg)
+
+![Twaalf andere lettertypes en groen vond ik goed en rood niet](readme-images/14dec-stijl-letters-andere-wel-en-niet.jpg)
+
+Deze drie plaatjes zijn screenshots van Google Fonts.
+
+Daarna bekeek ik combinaties met een letter voor de koppen, een voor de tekst en een extra letter. Climate Crisis viel af omdat ik de letters amper kon lezen en Lilita One ook. Nunito en Fraunces pasten er niet mooi bij, dus ik bekeek nog tien andere tekstletters. Mijn keuze werd Alfa Slab One voor de koppen, Bricolage Grotesque voor de tekst en de pixelletter Press Start 2P voor de namen bij mijn bolletjes.
+
+Ik zette ze in drie stappen in normal.css met font-face. Bij de tweede stap vergat ik het lettertype zelf in mijn commit te zetten. Op mijn site leek het te werken, maar de browser vond het bestand niet en liet system-ui zien, de reserveletter uit mijn font-family. Toen ik het bestand erbij committe klopte het wel. Na de derde stap zag ik de pixelletter eerst niet, omdat mijn browser de oude css nog bewaarde. Met Cmd + Shift + R kwam hij wel. Als laatste haalde ik bungee.ttf en rubik.ttf weg, want die gebruik ik niet meer.
+
+![Mijn site voor en na de nieuwe letters](readme-images/14dec-stijl-letters-voor-en-na.jpg)
+
+Dit zijn screenshots van mijn eigen site op 12 en 14 december.
+
+Bronnen zijn [Google Fonts](https://fonts.google.com), [Alfa Slab One](https://fonts.google.com/specimen/Alfa+Slab+One), [Bricolage Grotesque](https://fonts.google.com/specimen/Bricolage+Grotesque) en [Press Start 2P](https://fonts.google.com/specimen/Press+Start+2P).
+
 ### 13 dec - Mijn stijl zoeken met echte sites
 
 Sanne zei in mijn voortgangsgesprekken van 4 en 11 dec dat mijn site nog niet echt bij mij past. Ik weet zelf vaak niet wat ik mooi vind wel wat ik niet mooi vind. Daarom koos ik in rondes met ja en nee. Losse kleurcombinaties zeiden mij niks dus ik begon met echte sites.
