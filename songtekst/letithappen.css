@@ -29,6 +29,32 @@ main p {
 }
 
 /**************************
+* MARK: Grid
+**************************/
+
+/* mijn songtekst staat op een grid van 6 kolommen
+   display grid maakt van main een raster en elke p is een vak in dat raster
+   repeat(6, 1fr) maakt 6 kolommen die even breed zijn want fr betekent een deel van de ruimte
+   door 6 aan te passen verander ik hoeveel kolommen er zijn */
+main {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+}
+
+/* elke regel loopt over alle 6 kolommen
+   1 / -1 betekent van de eerste lijn tot de laatste lijn van het grid
+   main p staat ook bij basis maar hier staat alleen wat voor het grid is */
+main p {
+  grid-column: 1 / -1;
+}
+
+/* de eerste regel begint een kolom later net als in mijn schets
+   2 / -1 betekent van de tweede lijn tot de laatste lijn */
+.springen {
+  grid-column: 2 / -1;
+}
+
+/**************************
 * MARK: Contrast
 **************************/
 
