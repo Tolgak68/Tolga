@@ -263,23 +263,21 @@
       </section>
     </main>
 
-    <footer>
-      <!-- dit bolletje is een button die altijd rechtsonder in beeld staat
+       <!-- deze knop staat altijd rechtsonder in beeld
            commandfor wijst naar de dialog met id contact
            command show-modal opent hem als pop-up over de hele pagina
            dit werkt zonder JavaScript de browser regelt het zelf
-            aria-label is de naam voor screenreaders
-           hij begint met TK zodat de naam past bij wat je ziet -->
-      <button
-        class="bolletje"
-        commandfor="contact"
-        command="show-modal"
-        aria-label="TK, praat met mij"
-      >
-        TK
+           eerst stond er TK op maar mensen snapten niet dat je daar mijn contactformulier opent
+           nu staat er contact op en dat woord is ook meteen de naam voor screenreaders
+           daarom is een aria-label niet meer nodig -->
+      <button 
+       class="contactknop"
+       commandfor="contact" 
+       command="show-modal">
+        Contact
       </button>
 
-      <!-- de dialog is de pop-up zelf en is onzichtbaar tot het bolletje hem opent
+      <!-- de dialog is de pop-up zelf en is onzichtbaar tot de contactknop hem opent
            closedby any betekent dat hij ook sluit met Escape of een klik ernaast
            aria-labelledby wijst naar de h2 zo weet een screenreader hoe de pop-up heet -->
       <dialog id="contact" closedby="any" aria-labelledby="contact-titel">
