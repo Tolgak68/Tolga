@@ -294,6 +294,10 @@
           X
         </button>
         <p>Stuur me een vraag of een reactie op een bolletje.</p>
+        <!-- een * achter een label betekent dat je dat veld moet invullen
+             aria-hidden true zorgt dat een screenreader het sterretje niet voorleest
+             dat hoeft ook niet want required zegt al dat het veld verplicht is -->
+        <p>Velden met een * moet je invullen.</p>
         <!-- vanaf hier mijn eigen contactformulier van eerst
              naam is niet meer verplicht want om te antwoorden heb ik alleen je mail nodig
              web3forms.com stuurt het bericht door naar mijn mail
@@ -309,21 +313,21 @@
             name="redirect"
             value="https://tolgakece.nl/bedankt.html"
           />
-          <label for="naam">Naam (mag leeg)</label>
-          <input
-            type="text"
-            name="name"
-            id="naam"
-            placeholder="Bijvoorbeeld Sam"
-          />
-          <label for="email">E-mail</label>
+          <label for="naam">Naam</label>
+          <input type="text" name="name" id="naam" placeholder="Sam" />
+          <label for="email">E-mail <span aria-hidden="true">*</span></label>
           <input type="email" name="email" id="email" required />
-          <label for="bericht">Bericht</label>
+          <label for="bericht">Bericht <span aria-hidden="true">*</span></label>
           <textarea name="message" id="bericht" required></textarea>
+          <!-- de tekst staat in een eigen span want het label is flex
+               zonder die span komt het sterretje los rechts te staan -->
           <label>
             <input type="checkbox" name="consent" required />
-            Ik weet dat mijn naam, mail en bericht via Web3Forms naar Tolga gaan
-            en dat Tolga ze alleen gebruikt om te antwoorden.
+            <span>
+              Ik weet dat mijn naam, mail en bericht via Web3Forms naar Tolga
+              gaan en dat Tolga ze alleen gebruikt om te antwoorden.
+              <span aria-hidden="true">*</span>
+            </span>
           </label>
           <button type="submit">Verstuur</button>
         </form>
