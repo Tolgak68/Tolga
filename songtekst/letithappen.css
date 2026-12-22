@@ -16,9 +16,15 @@
 
 /* alle tekst op mijn pagina krijgt seraphs want alles in body neemt de letter over
    er staat geen reserveletter achter dus als seraphs niet laadt pakt de browser zijn eigen standaardletter
-   dat zag ik toen de komma nog fout stond */
+   dat zag ik toen de komma nog fout stond
+   max-width 30em maakt mijn tekst net zo breed als in mijn digital garden
+   dat is de tekstbreedte die ik in kolommen verdeel
+   margin auto zet de tekst in het midden en padding geeft ruimte aan de rand */
 body {
   font-family: "Seraphs";
+  max-width: 30em;
+  margin: auto;
+  padding: 1em;
 }
 
 /* de regels staan dicht op elkaar net als in mijn schets
