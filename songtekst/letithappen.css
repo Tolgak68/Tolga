@@ -90,25 +90,30 @@ main em {
 /* de letters van running springen op en neer zoals in mijn schets
    springen is de class van die regel in mijn html en daar staat elke letter in een eigen span
    nth-child telt de spans in die regel en odd betekent de 1e 3e 5e en 7e letter
-   vertical-align schuift een letter omhoog of omlaag terwijl hij in het woord blijft staan
-   door 0.4em aan te passen verander ik hoe hoog de letters springen */
+   position relative en top schuiven een letter omhoog of omlaag terwijl hij in het woord blijft staan
+   eerst deed ik dit met vertical-align maar dan werd de hele regel hoger en paste hij niet meer op mijn grid
+   met top schuift alleen de letter en blijft de regel 1 regel hoog
+   top -0.4em is 0.4em omhoog door 0.4em aan te passen verander ik hoe hoog de letters springen */
 .springen span:nth-child(odd) {
-  vertical-align: 0.4em;
+  position: relative;
+  top: -0.4em;
 }
 
 /* de letters van notion zakken als een golf naar beneden en weer omhoog
    de 1e en 6e letter blijven op de regel
    de 2e en 5e zakken een beetje en de 3e en 4e zakken het meest
-   een min bij vertical-align is naar beneden en een plus is naar boven
+   bij top is een plus naar beneden en een min naar boven
    de komma tussen twee selectors betekent dat ze allebei dezelfde regel krijgen */
 .golf span:nth-child(2),
 .golf span:nth-child(5) {
-  vertical-align: -0.2em;
+  position: relative;
+  top: 0.2em;
 }
 
 .golf span:nth-child(3),
 .golf span:nth-child(4) {
-  vertical-align: -0.4em;
+  position: relative;
+  top: 0.4em;
 }
 
 /**************************
@@ -119,11 +124,12 @@ main em {
    display grid maakt van de p een raster en de twee spans worden de twee vakken
    1fr 1fr maakt twee kolommen die even breed zijn want fr betekent een deel van de ruimte
    door 1fr 1fr aan te passen verander ik hoe breed de kolommen zijn
-   margin-top zet de laatste regel een stukje los van de rest */
+   1fr 1fr zijn allebei 3 van mijn 6 kolommen dus het past op mijn grid
+   margin-top 1lh zet de laatste regel precies 1 regel los van de rest */
 .kolommen {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  margin-top: 1em;
+  margin-top: 1lh;
 }
 
 /* min-content maakt elk deel zo smal als het langste woord daardoor komen de woorden onder elkaar
@@ -136,9 +142,10 @@ main em {
    justify-self end zet de span tegen de rechterkant van zijn kolom
    text-align right zet de woorden in de span ook rechts
    zo heb je links een rechte lijn en rechts een rechte lijn
-   margin-top 1em zet het tweede deel iets lager dan het eerste */
+   margin-top 1lh zet het tweede deel precies 1 regel lager dan het eerste
+   lh is de hoogte van 1 regel dus zo blijft het op mijn grid */
 .kolommen span:nth-child(2) {
   justify-self: end;
   text-align: right;
-  margin-top: 1em;
+  margin-top: 1lh;
 }
