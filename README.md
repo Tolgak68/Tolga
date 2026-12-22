@@ -48,6 +48,10 @@ Dit zijn screenshots van mijn eigen site.
 
 In mijn garden wil ik ook een vaste regelafstand gebruiken en de ruimtes tussen mijn kaartjes een veelvoud van die regel maken. Dan wordt mijn garden net zo rustig als mijn songtekst.
 
+De check-out
+
+Een grid helpt mij als ontwerper, omdat ik niet bij elk stuk opnieuw hoef te kiezen waar het komt en hoe groot het wordt. Het helpt de bezoeker, omdat alles op dezelfde lijnen staat en de pagina daardoor rustig leest. Chaos voorkom je met een vaste kolombreedte, een vaste regelafstand en maar een paar lettergroottes. Er mag een beetje gekkigheid in mijn werk, maar niet te veel. In mijn songtekst springen en golven twee woorden en is één regel heel groot, de rest volgt gewoon het grid. Juist omdat de rest rustig is, valt die gekkigheid op.
+
 Bronnen zijn de slides Sprint3 Regels–Spel 2 en de opdracht Hiërarchie en grid op DLO.
 
 ### 15 dec - Mijn songtekst in code
@@ -60,7 +64,7 @@ Dit zijn foto's van mijn eigen schetsen.
 
 Ik koos schets 2, omdat daar ritme, contrast en counterpoint in zitten. Een woord springt op en neer, een ander woord golft, één regel is veel groter dan de rest en de laatste regel staat in twee kolommen.
 
-Ik bouwde hem in een nieuwe map songtekst met de html en css van Let It Happen uit songs.zip. In de css van de docent stond een komma in plaats van een puntkomma, daardoor laadde Seraphs niet. Daarna deelde ik de tekst in met h1, p en em en maakte ik de regel in de em drie keer zo groot. Voor het ritme zette ik elke letter van twee woorden in een eigen span, zodat ik met nth-child en vertical-align letters omhoog en omlaag kon schuiven. Een span per letter en vertical-align waren nieuw voor mij. De laatste regel zette ik met grid in twee kolommen. Eerst stonden de woorden in de verkeerde kolom, omdat ik de spans meteen weer had dichtgedaan en ze dus leeg waren. Als laatste schreef ik bij alles uitgebreide notities, zodat ik mijn code kan uitleggen. Mijn songtekst staat op [tolgakece.nl/songtekst](https://tolgakece.nl/songtekst/).
+Ik bouwde hem in een nieuwe map songtekst met de html en css van Let It Happen uit songs.zip. In de css van de docent stond een komma in plaats van een puntkomma, daardoor laadde Seraphs niet. Daarna deelde ik de tekst in met h1, p en em en maakte ik de regel in de em drie keer zo groot. Voor het ritme zette ik elke letter van twee woorden in een eigen span, zodat ik met nth-child en vertical-align letters omhoog en omlaag kon schuiven. Een span per letter en vertical-align waren nieuw voor mij. De laatste regel zette ik met grid in twee kolommen. Eerst stonden de woorden in de verkeerde kolom, omdat ik de spans meteen weer had dichtgedaan en ze dus leeg waren. Als laatste schreef ik bij alles uitgebreide notities, zodat ik mijn code kan uitleggen. Mijn songtekst staat op [tolgakece.nl/songtekst/songtekst.html](https://tolgakece.nl/songtekst/songtekst.html).
 
 Wat ik nog niet in css kon maken is dat de grote regel ook op een breed scherm over drie regels loopt, zoals in mijn schets. Ook ziet alle tekst er dik uit, omdat Seraphs een variabel font is en ik nog niet weet hoe ik de dikte instel. Dat leer ik woensdag.
 
