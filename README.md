@@ -28,6 +28,28 @@ Mijn idee is een skill tree, zoals in een game. Ik sta in het midden en daaromhe
 
 ## Learning Log
 
+### 16 dec - Mijn songtekst op een grid en in mijn garden
+
+Woensdag ging de workshop over hiërarchie en grid. De opdracht was een grid maken voor mijn songtekst, met de maten van de kolommen en de regelafstand als basis. Op de slides stonden vier regels. Verdeel je tekstbreedte in kolommen, al je elementen zijn een veelvoud van je kolombreedte, bepaal de line-height bij je font-size en iedere verticale maat is een veelvoud van je line-height.
+
+Ik maakte mijn body 30em breed, net als mijn digital garden, en verdeelde main met grid in 6 kolommen. Elke regel loopt over alle kolommen en de eerste regel begint een kolom later, net als in mijn schets. Daarna gaf ik main een font-size van 1.25em en een line-height van 1.5. Zo is één regel 30 pixels hoog. Mijn grote regel is 3em met line-height 1 en dat is precies twee regels.
+
+Toen zag ik dat de regels van running en notion 38 pixels hoog waren in plaats van 30. Dat kwam door vertical-align, want daarmee wordt de hele regel hoger. Ik heb het vervangen door position relative met top. Dan schuift alleen de letter en blijft de regel 30 hoog. De ruimtes bij mijn laatste regel zette ik op 1lh, dat is precies één regel. Nu begint elke regel op een veelvoud van 30. Position relative met top en de eenheid lh waren nieuw voor mij.
+
+![Mijn songtekst in drie stappen op een grid van 6 kolommen en een regel van 30 pixels](readme-images/22dec-songtekst-grid.jpg)
+
+Dit zijn screenshots van mijn eigen songtekst. De roze kolommen en lijnen zijn er alleen ingetekend om het grid te laten zien.
+
+Daarna moest mijn songtekst bereikbaar zijn vanuit mijn digital garden en erop lijken. Ik zette Songtekst in het menu van mijn garden, naast Home en Learning Log. Mijn songtekst kreeg dezelfde navy en crème als mijn garden, in licht en donker, en hetzelfde menu zodat je terug kunt. Bij Songtekst staat aria-current page, zodat een screenreader weet op welke pagina je bent. De songtekst zelf blijft alleen letters in Seraphs. Mijn songtekst staat op [tolgakece.nl/songtekst/songtekst.html](https://tolgakece.nl/songtekst/songtekst.html).
+
+![Songtekst in het menu van mijn garden en mijn songtekst met de kleuren van mijn garden](readme-images/22dec-songtekst-in-garden.jpg)
+
+Dit zijn screenshots van mijn eigen site.
+
+In mijn garden wil ik ook een vaste regelafstand gebruiken en de ruimtes tussen mijn kaartjes een veelvoud van die regel maken. Dan wordt mijn garden net zo rustig als mijn songtekst.
+
+Bronnen zijn de slides Sprint3 Regels–Spel 2 en de opdracht Hiërarchie en grid op DLO.
+
 ### 15 dec - Mijn songtekst in code
 
 Ik maakte nog acht schetsen bij de twee uit de les, zodat ik er tien had. Ik lette op ritme en op wat de meeste aandacht krijgt. Bij de trap maakte ik de woorden ook steeds kleiner.
