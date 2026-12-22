@@ -41,10 +41,15 @@ main p {
 /* mijn songtekst staat op een grid van 6 kolommen
    display grid maakt van main een raster en elke p is een vak in dat raster
    repeat(6, 1fr) maakt 6 kolommen die even breed zijn want fr betekent een deel van de ruimte
-   door 6 aan te passen verander ik hoeveel kolommen er zijn */
+   door 6 aan te passen verander ik hoeveel kolommen er zijn
+   font-size 1.25em maakt mijn songtekst iets groter dan de rest van de pagina
+   line-height 1.5 maakt elke regel 1.5 keer zo hoog als de letter
+   die regelhoogte is de maat voor alles wat hoog is op mijn grid */
 main {
   display: grid;
   grid-template-columns: repeat(6, 1fr);
+  font-size: 1.25em;
+  line-height: 1.5;
 }
 
 /* elke regel loopt over alle 6 kolommen
@@ -69,7 +74,9 @@ main p {
    3em is 3 keer zo groot als de rest door 3em aan te passen verander ik hoe groot de regel wordt
    font-style normal want in mijn schets staat hij rechtop en de browser maakt een em normaal schuin
    line-height 1 maakt de regelafstand net zo hoog als de letter
-   zo blijven de regels dicht op elkaar als de grote regel over meerdere regels loopt */
+   zo blijven de regels dicht op elkaar als de grote regel over meerdere regels loopt
+   3em keer line-height 1 is 3em en dat is precies 2 regels van 1.5em
+   zo blijft de grote regel op mijn grid staan */
 main em {
   font-size: 3em;
   font-style: normal;
