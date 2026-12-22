@@ -11,6 +11,19 @@
 }
 
 /**************************
+* MARK: Kleuren
+**************************/
+
+/* dezelfde twee kleuren als mijn digital garden navy en creme
+   color-scheme light dark zegt dat mijn pagina licht en donker kan
+   light-dark kiest de eerste kleur als je computer op licht staat en de tweede als hij op donker staat */
+html {
+  color-scheme: light dark;
+  --achtergrond: light-dark(#fbf4e6, #1c2440);
+  --tekst: light-dark(#1c2440, #fbf4e6);
+}
+
+/**************************
 * MARK: Basis
 **************************/
 
@@ -19,12 +32,15 @@
    dat zag ik toen de komma nog fout stond
    max-width 30em maakt mijn tekst net zo breed als in mijn digital garden
    dat is de tekstbreedte die ik in kolommen verdeel
-   margin auto zet de tekst in het midden en padding geeft ruimte aan de rand */
+   margin auto zet de tekst in het midden en padding geeft ruimte aan de rand
+   background-color en color geven mijn pagina de navy en creme van mijn garden */
 body {
   font-family: "Seraphs";
   max-width: 30em;
   margin: auto;
   padding: 1em;
+  background-color: var(--achtergrond);
+  color: var(--tekst);
 }
 
 /* de regels staan dicht op elkaar net als in mijn schets
@@ -32,6 +48,22 @@ body {
    door main ervoor geldt dit alleen voor de songtekst en niet voor tame impala in mijn header */
 main p {
   margin: 0;
+}
+
+/* mijn menu staat naast elkaar net als in mijn digital garden
+   display flex zet de li's naast elkaar en gap geeft 1em ruimte ertussen
+   padding 0 en list-style none halen de inspringing en de bolletjes van de lijst weg */
+nav ul {
+  display: flex;
+  gap: 1em;
+  padding: 0;
+  list-style: none;
+}
+
+/* links krijgen dezelfde kleur als mijn tekst
+   anders maakt de browser ze blauw en dat is slecht te lezen op navy */
+a {
+  color: var(--tekst);
 }
 
 /**************************
