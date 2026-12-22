@@ -28,6 +28,20 @@ Mijn idee is een skill tree, zoals in een game. Ik sta in het midden en daaromhe
 
 ## Learning Log
 
+### 18 dec - Feedback op mijn songtekst en mijn website
+
+Vrijdag ging de uitleg over Seraphs. Seraphs is een variabel font met twee assen. Met wght kies je de dikte, van Light tot Bold, en met SRFS kies je de schreven, van Sans tot Calligraphic. Daarna kreeg ik feedback op mijn songtekst en op mijn website.
+
+Bij mijn contactformulier moet mag leeg achter Naam weg. De velden die je moet invullen krijgen een sterretje, zodat je meteen ziet wat verplicht is. In het naamveld komt gewoon een naam te staan in plaats van Bijvoorbeeld Sam.
+
+Mensen snappen het bolletje met TK rechtsonder niet. Ze zien mijn initialen, maar weten niet dat je daar het contactformulier opent. Ik ga het duidelijker maken met een ander icoontje of met een knop waar Contact op staat.
+
+Bij mijn songtekst kreeg ik de tip om het ritme van het nummer zelf te laten zien, zoals de drop en de herhaling. Dat neem ik mee als ik mijn songtekst verder maak met de dikte en de schreven van Seraphs en met animatie.
+
+Voor mijn garden was de feedback vooral om verder te werken. De bolletjes in mijn netwerk worden popovers, de lijst met kaartjes onderaan gaat weg en ik werk mijn netwerk verder uit. In de vakantie wil ik zoveel mogelijk afmaken, want na de vakantie is er nog één week voor feedback en daarna lever ik in.
+
+Bronnen zijn de slides Sprint 3 werkgroep 3 op DLO en de feedback die ik vrijdag kreeg.
+
 ### 16 dec - Mijn songtekst op een grid en in mijn garden
 
 Woensdag ging de workshop over hiërarchie en grid. De opdracht was een grid maken voor mijn songtekst, met de maten van de kolommen en de regelafstand als basis. Op de slides stonden vier regels. Verdeel je tekstbreedte in kolommen, al je elementen zijn een veelvoud van je kolombreedte, bepaal de line-height bij je font-size en iedere verticale maat is een veelvoud van je line-height.
