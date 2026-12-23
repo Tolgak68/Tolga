@@ -28,6 +28,24 @@ Mijn idee is een skill tree, zoals in een game. Ik sta in het midden en daaromhe
 
 ## Learning Log
 
+### 22 dec - Mijn contactformulier en contactknop duidelijker
+
+In de kerstvakantie werk ik verder aan mijn site. Ik begon met de feedback van 18 dec op mijn contactformulier.
+
+Mag leeg achter Naam is weg en in het naamveld staat nu gewoon Sam. Achter E-mail, Bericht en het vinkje staat een sterretje en bovenaan staat dat je die velden moet invullen. Het sterretje staat in een span met aria-hidden true. Een screenreader leest het dan niet voor, want door required hoor je al dat het veld verplicht is. Bij het vinkje staat de tekst samen met het sterretje in een eigen span. Het label is flex en anders komt het sterretje los rechts te staan.
+
+![Mijn contactformulier eerst en nu](readme-images/22dec-contactformulier.jpg)
+
+Daarna veranderde ik het bolletje met TK. Ik vergeleek drie opties op mijn eigen site, een knop met Contact, Contact in mijn menu en een bolletje met een envelop. Ik koos de knop met Contact, omdat een woord duidelijker is dan een plaatje en de knop in beeld blijft als je scrolt. In mijn menu viel er een bolletje van mijn netwerk over het woord heen.
+
+Omdat er nu Contact op de knop staat, heeft hij geen aria-label meer nodig. Een screenreader leest gewoon het woord voor. De class heet nu contactknop in plaats van bolletje, want het is geen rondje meer.
+
+![Het bolletje met TK en de drie opties voor mijn contactknop](readme-images/22dec-contactknop-opties.jpg)
+
+Dit zijn screenshots van mijn eigen site.
+
+Bron is de feedback die ik op 18 dec kreeg.
+
 ### 18 dec - Feedback op mijn songtekst en mijn website
 
 Vrijdag ging de uitleg over Seraphs. Seraphs is een variabel font met twee assen. Met wght kies je de dikte, van Light tot Bold, en met SRFS kies je de schreven, van Sans tot Calligraphic. Daarna kreeg ik feedback op mijn songtekst en op mijn website.
