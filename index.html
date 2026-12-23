@@ -22,7 +22,7 @@
 
     <header>
       <h1>Mijn groei als ontwerper en als persoon</h1>
-      <!-- aria-label geeft deze nav een naam zodat een screenreader hem niet verwart met mijn netwerk -->
+      <!-- aria-label geeft deze nav een naam voor screenreaders -->
       <nav aria-label="Hoofdmenu">
         <ul>
           <li><a href="index.html">Home</a></li>
@@ -39,18 +39,20 @@
            en daar omheen draait met een eigen hoek
            die hoek staat als custom property in de HTML zelf
            zo heeft elke tak en elk verhaal zijn eigen plek in de cirkel
-           nav eromheen omdat het netwerk ook navigatie is
-           aria-label geeft die nav een naam voor screenreaders -->
-      <nav class="netwerk" aria-label="Mijn takken">
+           section eromheen want het netwerk is een eigen deel van de pagina
+           eerst was het een nav maar de takken springen nu nergens meer heen
+           aria-label geeft de section een naam voor screenreaders -->
+      <section class="netwerk" aria-label="Mijn takken">
         <!-- ik ben het grote bolletje in het midden alles groeit hieruit -->
         <div class="ik">
           Ik
-          <!-- elke tak heeft een link die naar zijn sectie op de pagina springt
+               <!-- elke tak heeft een h2 met zijn naam
+               zo hoort elke h3 in een popover bij zijn tak
+               en kan een screenreader van tak naar tak springen
                de verhalen zijn de kleine bolletjes aan die tak
-               evenveel als er kaartjes in die sectie staan
-               een verhaal met class dicht is een kaartje dat op slot zit -->
+               een verhaal met class dicht zit nog op slot -->
           <div class="tak" style="--hoek: -130deg">
-            <a href="#gamen"><span>Gamen</span></a>
+           	<h2><span>Gamen</span></h2>
             <!-- elk bolletje is nu een button die zijn verhaal opent
                  command show-popover opent de popover met hetzelfde id als commandfor
                  de popover staat direct na zijn button
@@ -109,7 +111,7 @@
             </div>
           </div>
           <div class="tak" style="--hoek: -58deg">
-            <a href="#de-gym"><span>De gym</span></a>
+       	<h2><span>De gym</span></h2>
             <div class="verhaal" style="--hoek: -45deg">
               <button
                 commandfor="dun-naar-sterk"
@@ -182,7 +184,7 @@
             </div>
           </div>
           <div class="tak" style="--hoek: 14deg">
-            <a href="#ondernemen"><span>Ondernemen</span></a>
+        	<h2><span>Ondernemen</span></h2>
             <div class="verhaal" style="--hoek: -60deg">
               <button
                 commandfor="van-sale"
@@ -275,7 +277,7 @@
             </div>
           </div>
           <div class="tak" style="--hoek: 86deg">
-            <a href="#school"><span>School</span></a>
+          	<h2><span>School</span></h2>
             <div class="verhaal" style="--hoek: -60deg">
               <button
                 commandfor="andermans-bril"
@@ -380,7 +382,7 @@
             </div>
           </div>
           <div class="tak" style="--hoek: 158deg">
-            <a href="#hoe-ik-denk"><span>Hoe ik denk</span></a>
+            <h2><span>Hoe ik denk</span></h2>
             <div class="verhaal" style="--hoek: -60deg">
               <button
                 commandfor="misleiden"
@@ -483,7 +485,7 @@
             </div>
           </div>
         </div>
-      </nav>
+        </section>
    
     </main>
 

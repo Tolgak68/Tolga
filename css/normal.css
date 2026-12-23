@@ -471,25 +471,23 @@ form button:active {
   transform-origin: -1.5em center;
 }
 
-/* het roze bolletje van een tak is een link naar die sectie op de pagina
+/* het bolletje van een tak is een h2 met de naam erin
+   een h2 is van zichzelf groot en heeft ruimte eromheen
+   daarom zet ik font-size op 1em en margin op 0 anders wordt het bolletje te groot
    rotate met de hoek keer min 1 draait hem precies even ver terug
    als zijn tak gedraaid is en zo blijft de naam rechtop staan
    z-index legt het bolletje boven de streepjes van de verhalen */
-.tak > a {
+.tak > h2 {
   position: relative;
   width: 3em;
   aspect-ratio: 1;
+  margin: 0;
   border-radius: 50%;
   background: var(--roze);
   color: var(--tekst);
+  font-size: 1em;
   rotate: calc(var(--hoek) * -1);
   z-index: 1;
-}
-
-/* bij hover en bij tab focus wordt het bolletje blauw zo zie je ook zonder muis waar je bent */
-.tak > a:hover,
-.tak > a:focus {
-  background: var(--blauw);
 }
 
 /* de naam van de tak hangt onder zijn bolletje
@@ -500,7 +498,7 @@ form button:active {
    de namen staan in pixel zoals in een game
    pixel is een brede letter daarom is hij kleiner
    door 0.6em aan te passen verander ik hoe groot de namen zijn */
-.tak > a span {
+.tak > h2 span {
   position: absolute;
   top: 100%;
   left: 50%;
