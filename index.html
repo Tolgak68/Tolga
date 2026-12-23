@@ -110,9 +110,76 @@
           </div>
           <div class="tak" style="--hoek: -58deg">
             <a href="#de-gym"><span>De gym</span></a>
-            <div class="verhaal" style="--hoek: -45deg"><span></span></div>
-            <div class="verhaal" style="--hoek: 0deg"><span></span></div>
-            <div class="verhaal dicht" style="--hoek: 45deg"><span></span></div>
+            <div class="verhaal" style="--hoek: -45deg">
+              <button
+                commandfor="dun-naar-sterk"
+                command="show-popover"
+                aria-label="Van dun naar sterk"
+              ></button>
+              <div popover id="dun-naar-sterk">
+                <button
+                  class="sluit"
+                  commandfor="dun-naar-sterk"
+                  command="hide-popover"
+                  aria-label="Sluit Van dun naar sterk"
+                >
+                  X
+                </button>
+                <h3>Van dun naar sterk</h3>
+                <p>
+                  Ik begon met trainen omdat ik mezelf te dun vond. Inmiddels
+                  kan ik niet meer zonder. Ik train bij TrainMore, soms alleen en
+                  meestal met vrienden. Met vrienden kun je elkaar motiveren om
+                  meer gewicht te pakken en die laatste paar reps eruit te halen,
+                  en dat is goed voor je spiergroei. Ik houd alles bij, dus ik
+                  zie mezelf letterlijk sterker worden.
+                </p>
+              </div>
+            </div>
+            <div class="verhaal" style="--hoek: 0deg">
+              <button
+                commandfor="gym-app"
+                command="show-popover"
+                aria-label="Mijn gym app"
+              ></button>
+              <div popover id="gym-app">
+                <button
+                  class="sluit"
+                  commandfor="gym-app"
+                  command="hide-popover"
+                  aria-label="Sluit Mijn gym app"
+                >
+                  X
+                </button>
+                <h3>Mijn gym app</h3>
+                <p>
+                  Ik houd mijn trainingen bij in een app die ik zelf aan het
+                  bouwen ben. Schema's, gewichten, alles staat erin. Hij is nog
+                  niet af, hij zit in de testfase en ik verbeter hem steeds
+                  verder. Daar ben ik best trots op, want hij doet precies wat ik
+                  nodig heb en niks meer.
+                </p>
+              </div>
+            </div>
+            <!-- dit bolletje zit op slot en zegt dat ook in zijn popover -->
+            <div class="verhaal dicht" style="--hoek: 45deg">
+              <button
+                commandfor="gym-slot"
+                command="show-popover"
+                aria-label="Nog op slot"
+              ></button>
+              <div popover id="gym-slot">
+                <button
+                  class="sluit"
+                  commandfor="gym-slot"
+                  command="hide-popover"
+                  aria-label="Sluit het slot"
+                >
+                  X
+                </button>
+                <p>Dit bolletje zit nog op slot.</p>
+              </div>
+            </div>
           </div>
           <div class="tak" style="--hoek: 14deg">
             <a href="#ondernemen"><span>Ondernemen</span></a>
@@ -137,61 +204,6 @@
           </div>
         </div>
       </nav>
-      <section id="gamen">
-        <h2>Gamen</h2>
-        <ol>
-          <li>
-            <h3>GTA 6</h3>
-            <p>
-              Ik wacht al jaren op deze game. Twee keer uitgesteld, een hack
-              waarbij tientallen video's met gameplay lekten, en elke keer weer
-              aftellen naar een nieuwe datum. Vorige week kwam hij eindelijk
-              uit. En wat doe ik? Niks. Ik zit midden in een schoolblok, dus ik
-              heb er gewoon geen tijd voor. Jaren wachten op een game en hem dan
-              niet kunnen spelen, dat verzin je niet.
-            </p>
-          </li>
-          <li>
-            <h3>Skill trees</h3>
-            <p>
-              In bijna elke grote game zit een skill tree, zo'n boom waarin je
-              vaardigheden vrijspeelt. Spider-Man 2, God of War, noem maar op.
-              Ik vind dat gewoon een heel goed systeem, je ziet in één keer wat
-              je al kan en wat er nog op slot zit. Deze site werkt net zo,
-              alleen ben ik het personage.
-            </p>
-          </li>
-        </ol>
-      </section>
-      <section id="de-gym">
-        <h2>De gym</h2>
-        <ol>
-          <li>
-            <h3>Van dun naar sterk</h3>
-            <p>
-              Ik begon met trainen omdat ik mezelf te dun vond. Inmiddels kan ik
-              niet meer zonder. Ik train bij TrainMore, soms alleen en meestal
-              met vrienden. Met vrienden kun je elkaar motiveren om meer gewicht
-              te pakken en die laatste paar reps eruit te halen, en dat is goed
-              voor je spiergroei. Ik houd alles bij, dus ik zie mezelf
-              letterlijk sterker worden.
-            </p>
-          </li>
-          <li>
-            <h3>Mijn gym app</h3>
-            <p>
-              Ik houd mijn trainingen bij in een app die ik zelf aan het bouwen
-              ben. Schema's, gewichten, alles staat erin. Hij is nog niet af,
-              hij zit in de testfase en ik verbeter hem steeds verder. Daar ben
-              ik best trots op, want hij doet precies wat ik nodig heb en niks
-              meer.
-            </p>
-          </li>
-          <li class="slot">
-            <p>Dit bolletje zit nog op slot.</p>
-          </li>
-        </ol>
-      </section>
       <section id="ondernemen">
         <h2>Ondernemen</h2>
         <ol>

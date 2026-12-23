@@ -525,8 +525,9 @@ form button:active {
 }
 
 /* een verhaal dat op slot zit is leeg met een stippelrand
-   net als de sloten in mijn lijst */
-.verhaal.dicht > span {
+   zo zie je dat daar later nog een verhaal komt */
+.verhaal.dicht > span,
+.verhaal.dicht > button {
   background: var(--achtergrond);
   border: 0.15em dashed var(--paars);
 }
