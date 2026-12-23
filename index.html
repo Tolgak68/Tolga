@@ -51,8 +51,62 @@
                een verhaal met class dicht is een kaartje dat op slot zit -->
           <div class="tak" style="--hoek: -130deg">
             <a href="#gamen"><span>Gamen</span></a>
-            <div class="verhaal" style="--hoek: -35deg"><span></span></div>
-            <div class="verhaal" style="--hoek: 35deg"><span></span></div>
+            <!-- elk bolletje is nu een button die zijn verhaal opent
+                 command show-popover opent de popover met hetzelfde id als commandfor
+                 de popover staat direct na zijn button
+                 zo kom je met tab na het bolletje meteen in het verhaal
+                 aria-label is de naam van het bolletje voor screenreaders -->
+            <div class="verhaal" style="--hoek: -35deg">
+              <button
+                commandfor="gta6"
+                command="show-popover"
+                aria-label="GTA 6"
+              ></button>
+              <div popover id="gta6">
+                <button
+                  class="sluit"
+                  commandfor="gta6"
+                  command="hide-popover"
+                  aria-label="Sluit GTA 6"
+                >
+                  X
+                </button>
+                <h3>GTA 6</h3>
+                <p>
+                  Ik wacht al jaren op deze game. Twee keer uitgesteld, een hack
+                  waarbij tientallen video's met gameplay lekten, en elke keer
+                  weer aftellen naar een nieuwe datum. Vorige week kwam hij
+                  eindelijk uit. En wat doe ik? Niks. Ik zit midden in een
+                  schoolblok, dus ik heb er gewoon geen tijd voor. Jaren wachten
+                  op een game en hem dan niet kunnen spelen, dat verzin je niet.
+                </p>
+              </div>
+            </div>
+            <div class="verhaal" style="--hoek: 35deg">
+              <button
+                commandfor="skill-trees"
+                command="show-popover"
+                aria-label="Skill trees"
+              ></button>
+              <div popover id="skill-trees">
+                <button
+                  class="sluit"
+                  commandfor="skill-trees"
+                  command="hide-popover"
+                  aria-label="Sluit Skill trees"
+                >
+                  X
+                </button>
+                <h3>Skill trees</h3>
+                <p>
+                  In bijna elke grote game zit een skill tree, zo'n boom waarin
+                  je vaardigheden vrijspeelt. Spider-Man 2, God of War, noem maar
+                  op. Ik vind dat gewoon een heel goed systeem, je ziet in één
+                  keer wat je al kan en wat er nog op slot zit. Deze site werkt
+                  net zo, alleen ben ik het personage.
+                </p>
+              </div>
+            </div>
           </div>
           <div class="tak" style="--hoek: -58deg">
             <a href="#de-gym"><span>De gym</span></a>

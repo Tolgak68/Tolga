@@ -188,8 +188,9 @@ dialog {
 }
 
 /* het kruisje rechtsboven in de pop-up
-   position absolute zet hem op een vaste plek binnen de dialog */
-dialog .sluit {
+   position absolute zet hem op een vaste plek binnen de dialog of de popover
+   dialog staat er niet meer voor zodat het kruisje in allebei werkt */
+.sluit {
   position: absolute;
   top: 0.5em;
   right: 0.5em;
@@ -210,6 +211,27 @@ dialog h2 {
    de laatste twee tekens bb maken hem een beetje doorzichtig
    en de blur maakt de pagina erachter wazig */
 dialog::backdrop {
+  background-color: #15111fbb;
+  backdrop-filter: blur(0.5em);
+}
+
+/* het verhaal achter een bolletje is een popover
+   een popover staat vanzelf in het midden van het scherm
+   hij staat in mijn html binnen ik en daar is de letter dik en de tekst in de achtergrondkleur
+   daarom zet ik font-family en color hier terug naar mijn gewone tekst
+   de rest is dezelfde stijl als mijn contactformulier */
+[popover] {
+  width: min(30em, 100% - 2em);
+  padding: 2em;
+  border: 0.1em solid var(--paars);
+  border-radius: 1em;
+  background: var(--achtergrond);
+  color: var(--tekst);
+  font-family: "Bricolage Grotesque", system-ui;
+}
+
+/* dezelfde wazige donkere laag als achter mijn contactformulier */
+[popover]::backdrop {
   background-color: #15111fbb;
   backdrop-filter: blur(0.5em);
 }
@@ -494,7 +516,8 @@ form button:active {
 }
 
 /* het kleine blauwe bolletje van een verhaal */
-.verhaal > span {
+.verhaal > span,
+.verhaal > button {
   width: 1.5em;
   aspect-ratio: 1;
   border-radius: 50%;
@@ -506,6 +529,20 @@ form button:active {
 .verhaal.dicht > span {
   background: var(--achtergrond);
   border: 0.15em dashed var(--paars);
+}
+
+/* een verhaal dat je kunt openen is een button
+   padding en margin 0 halen de ruimte van mijn gewone buttons weg
+   anders is het bolletje geen rondje meer */
+.verhaal > button {
+  padding: 0;
+  margin: 0;
+}
+
+/* bij hover en bij tab focus wordt het bolletje groter zo zie je dat je erop kunt klikken */
+.verhaal > button:hover,
+.verhaal > button:focus-visible {
+  scale: 1.3;
 }
 
 /* op grotere schermen worden de takken langer
