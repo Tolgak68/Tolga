@@ -46,13 +46,13 @@
         <!-- ik ben het grote bolletje in het midden alles groeit hieruit -->
         <div class="ik">
           Ik
-               <!-- elke tak heeft een h2 met zijn naam
+          <!-- elke tak heeft een h2 met zijn naam
                zo hoort elke h3 in een popover bij zijn tak
                en kan een screenreader van tak naar tak springen
                de verhalen zijn de kleine bolletjes aan die tak
                een verhaal met class dicht zit nog op slot -->
           <div class="tak" style="--hoek: -130deg">
-           	<h2><span>Gamen</span></h2>
+            <h2><span>Gamen</span></h2>
             <!-- elk bolletje is nu een button die zijn verhaal opent
                  command show-popover opent de popover met hetzelfde id als commandfor
                  de popover staat direct na zijn button
@@ -102,16 +102,16 @@
                 <h3>Skill trees</h3>
                 <p>
                   In bijna elke grote game zit een skill tree, zo'n boom waarin
-                  je vaardigheden vrijspeelt. Spider-Man 2, God of War, noem maar
-                  op. Ik vind dat gewoon een heel goed systeem, je ziet in één
-                  keer wat je al kan en wat er nog op slot zit. Deze site werkt
-                  net zo, alleen ben ik het personage.
+                  je vaardigheden vrijspeelt. Spider-Man 2, God of War, noem
+                  maar op. Ik vind dat gewoon een heel goed systeem, je ziet in
+                  één keer wat je al kan en wat er nog op slot zit. Deze site
+                  werkt net zo, alleen ben ik het personage.
                 </p>
               </div>
             </div>
           </div>
           <div class="tak" style="--hoek: -58deg">
-       	<h2><span>De gym</span></h2>
+            <h2><span>De gym</span></h2>
             <div class="verhaal" style="--hoek: -45deg">
               <button
                 commandfor="dun-naar-sterk"
@@ -130,11 +130,11 @@
                 <h3>Van dun naar sterk</h3>
                 <p>
                   Ik begon met trainen omdat ik mezelf te dun vond. Inmiddels
-                  kan ik niet meer zonder. Ik train bij TrainMore, soms alleen en
-                  meestal met vrienden. Met vrienden kun je elkaar motiveren om
-                  meer gewicht te pakken en die laatste paar reps eruit te halen,
-                  en dat is goed voor je spiergroei. Ik houd alles bij, dus ik
-                  zie mezelf letterlijk sterker worden.
+                  kan ik niet meer zonder. Ik train bij TrainMore, soms alleen
+                  en meestal met vrienden. Met vrienden kun je elkaar motiveren
+                  om meer gewicht te pakken en die laatste paar reps eruit te
+                  halen, en dat is goed voor je spiergroei. Ik houd alles bij,
+                  dus ik zie mezelf letterlijk sterker worden.
                 </p>
               </div>
             </div>
@@ -158,8 +158,8 @@
                   Ik houd mijn trainingen bij in een app die ik zelf aan het
                   bouwen ben. Schema's, gewichten, alles staat erin. Hij is nog
                   niet af, hij zit in de testfase en ik verbeter hem steeds
-                  verder. Daar ben ik best trots op, want hij doet precies wat ik
-                  nodig heb en niks meer.
+                  verder. Daar ben ik best trots op, want hij doet precies wat
+                  ik nodig heb en niks meer.
                 </p>
               </div>
             </div>
@@ -184,7 +184,7 @@
             </div>
           </div>
           <div class="tak" style="--hoek: 14deg">
-        	<h2><span>Ondernemen</span></h2>
+            <h2><span>Ondernemen</span></h2>
             <div class="verhaal" style="--hoek: -60deg">
               <button
                 commandfor="van-sale"
@@ -277,7 +277,7 @@
             </div>
           </div>
           <div class="tak" style="--hoek: 86deg">
-          	<h2><span>School</span></h2>
+            <h2><span>School</span></h2>
             <div class="verhaal" style="--hoek: -60deg">
               <button
                 commandfor="andermans-bril"
@@ -485,21 +485,17 @@
             </div>
           </div>
         </div>
-        </section>
-   
+      </section>
     </main>
-
-       <!-- deze knop staat altijd rechtsonder in beeld
+    <footer>
+      <!-- deze knop staat altijd rechtsonder in beeld
            commandfor wijst naar de dialog met id contact
            command show-modal opent hem als pop-up over de hele pagina
            dit werkt zonder JavaScript de browser regelt het zelf
            eerst stond er TK op maar mensen snapten niet dat je daar mijn contactformulier opent
            nu staat er contact op en dat woord is ook meteen de naam voor screenreaders
            daarom is een aria-label niet meer nodig -->
-      <button 
-       class="contactknop"
-       commandfor="contact" 
-       command="show-modal">
+      <button class="contactknop" commandfor="contact" command="show-modal">
         Contact
       </button>
 

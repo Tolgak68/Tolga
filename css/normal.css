@@ -71,7 +71,7 @@ body {
   color: var(--tekst);
 }
 
-/* ook h3 krijgt de kopletter zodat de titels van mijn kaartjes erbij passen
+/* ook h3 krijgt de kopletter zodat de titels van mijn verhalen erbij passen
    font-weight 400 laat de letter zoals hij is anders maakt de browser hem nep dikker */
 h1,
 h2,
@@ -172,7 +172,7 @@ footer ul {
   background: var(--paars);
 }
 
-/* de pop-up zelf in dezelfde stijl als mijn kaartjes
+/* de pop-up zelf heeft dezelfde kleuren als mijn site met een dunne rand en ronde hoeken
    min pakt de kleinste van de twee
    dus op een telefoon wordt hij net zo breed als het scherm min wat lucht */
 dialog {
@@ -510,29 +510,23 @@ form button:active {
   font-size: 0.6em;
 }
 
-/* het kleine blauwe bolletje van een verhaal */
-.verhaal > span,
+/* het kleine bolletje van een verhaal is een button die zijn popover opent
+   padding en margin 0 halen de ruimte van mijn gewone buttons weg
+   anders is het bolletje geen rondje meer */
 .verhaal > button {
   width: 1.5em;
   aspect-ratio: 1;
+  padding: 0;
+  margin: 0;
   border-radius: 50%;
   background: var(--blauw);
 }
 
 /* een verhaal dat op slot zit is leeg met een stippelrand
    zo zie je dat daar later nog een verhaal komt */
-.verhaal.dicht > span,
 .verhaal.dicht > button {
   background: var(--achtergrond);
   border: 0.15em dashed var(--paars);
-}
-
-/* een verhaal dat je kunt openen is een button
-   padding en margin 0 halen de ruimte van mijn gewone buttons weg
-   anders is het bolletje geen rondje meer */
-.verhaal > button {
-  padding: 0;
-  margin: 0;
 }
 
 /* bij hover en bij tab focus wordt het bolletje groter zo zie je dat je erop kunt klikken */
@@ -558,33 +552,10 @@ form button:active {
 /**************************
 * MARK: Main
 **************************/
-
-main ol {
-  display: grid;
-  /* door 15em aan te passen verander ik hoe smal een kaartje mag worden, past hij niet meer dan gaat hij naar de volgende rij */
-  grid-template-columns: repeat(auto-fit, minmax(15em, 1fr));
-  gap: 3em;
-  /* door 2em aan te passen verander ik hoe ver de kaartjes van de paarse lijn af staan */
-  padding-left: 2em;
-  border-left: 0.2em solid var(--paars);
-}
-
-/* elke vaardigheid als kaartje */
-main li {
-  padding: 1em;
-  border: 0.1em solid var(--paars);
-  border-radius: 1em;
-}
-
+/* de titel boven een verhaal in een popover heeft geen eigen ruimte nodig */
 main h3 {
   margin-top: 0;
   margin-bottom: 0;
-}
-
-/* het lege slot met stippellijnen */
-.slot {
-  border-style: dashed;
-  padding: 0.3em;
 }
 
 /**************************
