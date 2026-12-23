@@ -28,6 +28,28 @@ Mijn idee is een skill tree, zoals in een game. Ik sta in het midden en daaromhe
 
 ## Learning Log
 
+### 23 dec - De bolletjes in mijn netwerk zijn popovers
+
+De feedback op mijn garden was dat de bolletjes in mijn netwerk popovers moesten worden en dat de lijst onderaan weg kon. Alle verhalen stonden daar in kaartjes onder elkaar, dus je moest ver scrollen. Nu klik je op een bolletje en lees je het verhaal meteen.
+
+Ik begon met alleen Gamen als proef. Toen dat werkte, deed ik hetzelfde bij De gym, Ondernemen, School en Hoe ik denk. Alle 17 bolletjes openen nu een popover. De twee bolletjes met een stippelrand zeggen dat ze nog op slot zitten.
+
+![Eerst een lange lijst onder mijn netwerk en nu een verhaal per bolletje](readme-images/23dec-popovers.jpg)
+
+Dit zijn screenshots van mijn eigen site.
+
+Het verhaal opent in het midden van het scherm, net als mijn contactformulier. Ik keek ook naar een versie waarbij het verhaal naast het bolletje hangt, maar het midden werkt overal hetzelfde, ook op een telefoon.
+
+Een popover was nieuw voor mij. Het lijkt op mijn dialog, want de button gebruikt ook commandfor en command, maar nu met show-popover. De popover staat in mijn html direct na zijn bolletje. Als je met tab werkt, kom je na het bolletje dus meteen in het verhaal. Elk bolletje heeft een aria-label met de titel van het verhaal. Bij hover en bij focus wordt het bolletje groter, zodat je ziet dat je erop kunt klikken.
+
+De namen van mijn takken waren links naar de lijst. Die lijst is weg, dus nu zijn het h2 koppen. De titels in de popovers zijn h3 en horen zo bij hun tak.
+
+Er ging ook iets mis. Prettier gaf een melding toen ik mijn html opsloeg. De openingstag van mijn footer was weg, terwijl de sluittag er nog stond. Daardoor stonden GitHub en Mail onder elkaar met bolletjes ervoor. Ik heb de tag teruggezet en de css van de oude lijst opgeruimd.
+
+Nu wil ik mijn netwerk laten bewegen met css. De bolletjes krijgen eerst meer ruimte, want een paar raken elkaar bijna.
+
+Bronnen zijn de feedback die ik op 18 dec kreeg en het practicum position en dialogs op DLO.
+
 ### 22 dec - Mijn contactformulier en contactknop duidelijker
 
 In de kerstvakantie werk ik verder aan mijn site. Ik begon met de feedback van 18 dec op mijn contactformulier.
