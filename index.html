@@ -183,10 +183,96 @@
           </div>
           <div class="tak" style="--hoek: 14deg">
             <a href="#ondernemen"><span>Ondernemen</span></a>
-            <div class="verhaal" style="--hoek: -60deg"><span></span></div>
-            <div class="verhaal" style="--hoek: -20deg"><span></span></div>
-            <div class="verhaal" style="--hoek: 20deg"><span></span></div>
-            <div class="verhaal dicht" style="--hoek: 60deg"><span></span></div>
+            <div class="verhaal" style="--hoek: -60deg">
+              <button
+                commandfor="van-sale"
+                command="show-popover"
+                aria-label="Van sale naar leveranciers"
+              ></button>
+              <div popover id="van-sale">
+                <button
+                  class="sluit"
+                  commandfor="van-sale"
+                  command="hide-popover"
+                  aria-label="Sluit Van sale naar leveranciers"
+                >
+                  X
+                </button>
+                <h3>Van sale naar leveranciers</h3>
+                <p>
+                  Mijn eerste handel begon met tweede kans designer spullen die
+                  ik in de sale kocht. Die verkocht ik door. Daarna dacht ik,
+                  waarom zoek ik niet gewoon zelf leveranciers? Zo ging ik
+                  kleding, speelgoed en schoenen verkopen. Daar heb ik leren
+                  handelen.
+                </p>
+              </div>
+            </div>
+            <div class="verhaal" style="--hoek: -20deg">
+              <button
+                commandfor="tk-flowers"
+                command="show-popover"
+                aria-label="TK FLOWERS"
+              ></button>
+              <div popover id="tk-flowers">
+                <button
+                  class="sluit"
+                  commandfor="tk-flowers"
+                  command="hide-popover"
+                  aria-label="Sluit TK FLOWERS"
+                >
+                  X
+                </button>
+                <h3>TK FLOWERS</h3>
+                <p>
+                  Van alles wat ik verkocht heb vind ik TK FLOWERS het leukst,
+                  mijn eigen bloemenmerk. Boeketten en losse rozen met een luxe
+                  uitstraling. Bloemen verkopen klinkt simpel, maar alles moet
+                  kloppen, de inkoop, de foto's, de hele uitstraling eromheen.
+                </p>
+              </div>
+            </div>
+            <div class="verhaal" style="--hoek: 20deg">
+              <button
+                commandfor="mijn-doel"
+                command="show-popover"
+                aria-label="Mijn doel"
+              ></button>
+              <div popover id="mijn-doel">
+                <button
+                  class="sluit"
+                  commandfor="mijn-doel"
+                  command="hide-popover"
+                  aria-label="Sluit Mijn doel"
+                >
+                  X
+                </button>
+                <h3>Mijn doel</h3>
+                <p>
+                  Waar dit allemaal heen moet? Een succesvolle onderneming. Het
+                  maakt me eerlijk gezegd niet uit in wat. Ik probeer dingen
+                  uit, stop met wat niet werkt en ga door met wat wel werkt.
+                </p>
+              </div>
+            </div>
+            <div class="verhaal dicht" style="--hoek: 60deg">
+              <button
+                commandfor="ondernemen-slot"
+                command="show-popover"
+                aria-label="Nog op slot"
+              ></button>
+              <div popover id="ondernemen-slot">
+                <button
+                  class="sluit"
+                  commandfor="ondernemen-slot"
+                  command="hide-popover"
+                  aria-label="Sluit het slot"
+                >
+                  X
+                </button>
+                <p>Dit bolletje zit nog op slot.</p>
+              </div>
+            </div>
           </div>
           <div class="tak" style="--hoek: 86deg">
             <a href="#school"><span>School</span></a>
@@ -204,40 +290,6 @@
           </div>
         </div>
       </nav>
-      <section id="ondernemen">
-        <h2>Ondernemen</h2>
-        <ol>
-          <li>
-            <h3>Van sale naar leveranciers</h3>
-            <p>
-              Mijn eerste handel begon met tweede kans designer spullen die ik
-              in de sale kocht. Die verkocht ik door. Daarna dacht ik, waarom
-              zoek ik niet gewoon zelf leveranciers? Zo ging ik kleding,
-              speelgoed en schoenen verkopen. Daar heb ik leren handelen.
-            </p>
-          </li>
-          <li>
-            <h3>TK FLOWERS</h3>
-            <p>
-              Van alles wat ik verkocht heb vind ik TK FLOWERS het leukst, mijn
-              eigen bloemenmerk. Boeketten en losse rozen met een luxe
-              uitstraling. Bloemen verkopen klinkt simpel, maar alles moet
-              kloppen, de inkoop, de foto's, de hele uitstraling eromheen.
-            </p>
-          </li>
-          <li>
-            <h3>Mijn doel</h3>
-            <p>
-              Waar dit allemaal heen moet? Een succesvolle onderneming. Het
-              maakt me eerlijk gezegd niet uit in wat. Ik probeer dingen uit,
-              stop met wat niet werkt en ga door met wat wel werkt.
-            </p>
-          </li>
-          <li class="slot">
-            <p>Dit bolletje zit nog op slot.</p>
-          </li>
-        </ol>
-      </section>
       <section id="school">
         <h2>School</h2>
         <ol>
