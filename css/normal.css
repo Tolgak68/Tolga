@@ -124,9 +124,6 @@ body > a:first-of-type:focus {
 * MARK: Header
 **************************/
 
-header {
-}
-
 nav ul {
   display: flex;
   gap: 1em;
@@ -563,9 +560,6 @@ form button:active {
 /**************************
 * MARK: Main
 **************************/
-
-main {
-}
 
 main ol {
   display: grid;
