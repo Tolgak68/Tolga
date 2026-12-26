@@ -28,6 +28,21 @@ Mijn idee is een skill tree, zoals in een game. Ik sta in het midden en daaromhe
 
 ## Learning Log
 
+### 26 dec - Onderzoek voor mijn nieuwe netwerk
+
+Ik ben niet tevreden met mijn netwerk. Het is een plat rond web, ik vind het te simpel en te saai en op een telefoon ziet het er niet uit. Mijn vraag voor dit onderzoek was hoe ik mijn verhalen met elkaar kan verbinden zodat het ook op een telefoon duidelijk is.
+
+De eerste voorbeelden die ik bekeek waren onder andere een ganzenbord, een tijdlijn en een enorme boom met alle soorten leven. Die ronde vond ik te vaag. Op een ganzenbord of een poster kun je niet tikken, dus ik zag niet hoe dat op een telefoon zou werken. In de tijdlijn en de boom staan duizenden dingen, terwijl mijn netwerk maar 17 bolletjes heeft. En bij de meeste snapte ik pas na uitleg wat ze met mijn site te maken hadden.
+
+Toen begon ik bij de apps die ik zelf elke dag gebruik. Ik maakte screenshots van Snapchat, TikTok en Instagram op mijn telefoon. Daar kwamen nog zes voorbeelden bij en alles staat nu op een bord met drie vragen.
+
+Bij hoe verbind je verhalen zag ik dat de skill tree van God of War lijnen tussen de bolletjes heeft en met kleur laat zien wat al vrij is. Bij Candy Crush volg je één pad, dus je weet altijd wat het volgende is. Bij hoe laat je zien wat belangrijk is valt op Instagram het grootste rondje met de gekleurde rand het meest op en op de Apple Watch zijn de rondjes in het midden groter dan aan de rand. Bij wat werkt op een telefoon laat TikTok één ding per scherm zien, zie je op de kaart van Snapchat alles in één beeld en is The Garden een rustige lijst waar je doorheen scrolt.
+
+Wat me opvalt is dat overzicht en leesbaarheid elkaar op een telefoon in de weg zitten. Op de kaart van Snapchat zie je alles tegelijk, maar dan wordt het klein en druk. Bij TikTok is alles groot en rustig, maar dan zie je niet wat er nog meer is. Mijn netwerk moet daar ergens tussenin zitten. Hoe dat eruit kan zien ga in de volgende stappen achter komen.
+![Mijn onderzoeksbord met negen voorbeelden](readme-images/26dec-onderzoek.jpg)
+
+Bronnen zijn mijn eigen screenshots van Snapchat, TikTok en Instagram, [God of War Ragnarök op IGN](https://www.ign.com/wikis/god-of-war-ragnarok/Skills), [Candy Crush Friends Saga](https://apps.apple.com/us/app/candy-crush-friends-saga/id1225867923), [een mindmap van Miro](https://miro.com/templates/project-planning-mind-map/), [de Apple Watch](https://support.apple.com/nl-nl/guide/watch/apda1bf1a95b/watchos), [Two26 Studio op Awwwards](https://www.awwwards.com/sites/two26-studio) en [The Garden van Maggie Appleton](https://maggieappleton.com/garden).
+
 ### 23 dec - De bolletjes in mijn netwerk zijn popovers
 
 De feedback op mijn garden was dat de bolletjes in mijn netwerk popovers moesten worden en dat de lijst onderaan weg kon. Alle verhalen stonden daar in kaartjes onder elkaar, dus je moest ver scrollen. Nu klik je op een bolletje en lees je het verhaal meteen.
