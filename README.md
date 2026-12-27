@@ -28,6 +28,22 @@ Mijn idee is een skill tree, zoals in een game. Ik sta in het midden en daaromhe
 
 ## Learning Log
 
+### 27 dec - Drie schetsen voor mijn netwerk
+
+Uit mijn onderzoek kwam dat overzicht en leesbaarheid elkaar op een telefoon in de weg zitten. Daarom heb ik drie manieren geschetst om mijn verhalen te verbinden, elk op één telefoon.
+
+De eerste is een pad. Je begint bij ik en volgt de lijn langs mijn takken naar beneden. In mijn schets zie je nog niet goed waar een nieuwe tak begint. De laatste lijn heb ik doorgetrokken tot de rand van de telefoon, zodat je ziet dat het pad verdergaat als je scrolt.
+
+De tweede heeft groepjes. Elke tak is een grote cirkel met de verhalen er als kleine bolletjes omheen. Alle vijf de takken passen zo in één beeld, maar er is weinig plek voor de namen van de verhalen.
+
+Bij de derde vult één tak bijna het hele scherm. Dat is rustig en er is genoeg plek voor namen, maar je ziet niet dat er nog meer takken zijn dan Gamen en De gym.
+
+Elke schets is dus ergens anders goed in. De groepjes geven het meeste overzicht, de grote tak is het best te lezen en het pad zit daar tussenin. Welke het beste bij mijn verhalen past, wil ik pas bepalen als ik ze met echte titels en kleuren naast elkaar zie.
+
+![Mijn schetsen van een pad, groepjes en één grote tak](readme-images/27dec-schetsen.jpg)
+
+Dit zijn mijn eigen schetsen.
+
 ### 26 dec - Onderzoek voor mijn nieuwe netwerk
 
 Ik ben niet tevreden met mijn netwerk. Het is een plat rond web, ik vind het te simpel en te saai en op een telefoon ziet het er niet uit. Mijn vraag voor dit onderzoek was hoe ik mijn verhalen met elkaar kan verbinden zodat het ook op een telefoon duidelijk is.
