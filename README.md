@@ -28,6 +28,20 @@ Mijn idee is een skill tree, zoals in een game. Ik sta in het midden en daaromhe
 
 ## Learning Log
 
+### 31 dec - Wireframes van mijn drie schetsen
+
+Van mijn drie schetsen zijn er nu wireframes in Figma. Alles is grijs en de letters zijn overal hetzelfde. Zo kijk ik alleen naar de plek van de dingen en niet naar kleur of stijl. Alle vijf de takken en de echte titels van mijn verhalen staan erin.
+
+Het pad werkt met alle takken. Elke tak heeft een eigen kant en bij elke bocht begint een nieuwe. Je moet wel ruim drie schermen scrollen om alles te zien.
+
+Bij de groepjes zag ik pas met de echte titels dat het links krap was. Misleiden en Andermans Bril stonden bijna tegen de rand van de telefoon. Andermans Bril stond ook zo dicht onder Hoe ik denk dat het leek alsof hij daarbij hoorde, terwijl hij bij School hoort. Daarom staan de namen nu verder van de rand en staat School lager.
+
+Bij de grote tak passen alle namen ruim en zie je meteen welk verhaal bij welke tak hoort. Op het eerste scherm staat alleen Ik met een stukje van de volgende cirkel. De eerste naam zie je pas als je scrolt.
+
+Hierna maak ik er een prototype van zodat ik kan testen of het ook werkt als je scrolt en tikt.
+
+![Wireframes van het pad, de groepjes en de grote tak](readme-images/31dec-wireframes.jpg)
+
 ### 31 dec - Mijn drie schetsen verbeterd
 
 Bij het pad, de groepjes en de grote tak was er nog iets niet goed. Daarom heb ik ze alle drie opnieuw geschetst en per schets één probleem opgelost.
