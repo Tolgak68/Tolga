@@ -28,6 +28,21 @@ Mijn idee is een skill tree, zoals in een game. Ik sta in het midden en daaromhe
 
 ## Learning Log
 
+### 31 dec - Mijn drie schetsen verbeterd
+
+Bij het pad, de groepjes en de grote tak was er nog iets niet goed. Daarom heb ik ze alle drie opnieuw geschetst en per schets één probleem opgelost.
+
+Bij het pad zag je niet goed waar een nieuwe tak begint. Nu heeft elke tak een eigen kant. Gamen staat rechts, dan maakt het pad een bocht en begint De gym links. De namen van de takken zijn ook groter. Daardoor zie je beter waar De gym begint.
+
+Bij de groepjes was er weinig plek voor de namen van de verhalen. De kleine bolletjes hangen nu aan een lijntje verder van de tak af, met de naam erbij. Een lange naam zoals Van dun naar sterk staat op twee regels. Zo passen de namen wel, maar niet meer alle takken in één beeld. Voor de rest moet je scrollen.
+
+Bij de grote tak zag je niet dat er nog meer takken zijn. Nu steekt onderaan de volgende cirkel al een stukje uit en loopt er rechts een lijn door. Je ziet dus dat er nog iets komt, alleen nog niet welke tak dat is.
+
+Hierna werk ik de drie schetsen uit in wireframes met de echte titels.
+
+![Mijn verbeterde schetsen van het pad, de groepjes en de grote tak](readme-images/31dec-schetsen-ronde2.jpg)
+
+
 ### 27 dec- Acht schetsen voor mijn netwerk
 
 Uit mijn onderzoek kwam dat overzicht en leesbaarheid elkaar op een telefoon in de weg zitten. Daarom heb ik acht manieren geschetst om mijn verhalen te verbinden, elk op één telefoon. Daarna legde ik ze naast elkaar en keek ik welke het beste bij mijn netwerk passen.
