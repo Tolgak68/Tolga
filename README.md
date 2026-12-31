@@ -28,21 +28,22 @@ Mijn idee is een skill tree, zoals in een game. Ik sta in het midden en daaromhe
 
 ## Learning Log
 
-### 27 dec - Drie schetsen voor mijn netwerk
+### 27 dec- Acht schetsen voor mijn netwerk
 
-Uit mijn onderzoek kwam dat overzicht en leesbaarheid elkaar op een telefoon in de weg zitten. Daarom heb ik drie manieren geschetst om mijn verhalen te verbinden, elk op één telefoon.
+Uit mijn onderzoek kwam dat overzicht en leesbaarheid elkaar op een telefoon in de weg zitten. Daarom heb ik acht manieren geschetst om mijn verhalen te verbinden, elk op één telefoon. Daarna legde ik ze naast elkaar en keek ik welke het beste bij mijn netwerk passen.
 
-De eerste is een pad. Je begint bij ik en volgt de lijn langs mijn takken naar beneden. In mijn schets zie je nog niet goed waar een nieuwe tak begint. De laatste lijn heb ik doorgetrokken tot de rand van de telefoon, zodat je ziet dat het pad verdergaat als je scrolt.
+Vijf schetsen vallen af. De skill tree past goed bij gamen, maar met drie takken is de telefoon al vol en ik heb er vijf. Bij de rondjes bovenaan zie je maar één tak tegelijk en er zijn geen lijnen, dus het voelt meer als een menu dan als een netwerk. In de honingraat passen alle takken, maar de kleine bolletjes hebben geen plek voor een naam en je ziet niet goed bij welke tak ze horen. Op de kaart met eilanden zie je goed wat bij elkaar hoort, alleen zijn de eilanden niet met elkaar verbonden. De lijst met lijnen is het best te lezen, maar lijkt op de lijst die ik juist van mijn site had gehaald.
 
-De tweede heeft groepjes. Elke tak is een grote cirkel met de verhalen er als kleine bolletjes omheen. Alle vijf de takken passen zo in één beeld, maar er is weinig plek voor de namen van de verhalen.
+Het pad, de groepjes en de grote tak blijven over. Bij het pad begin je bij ik en volg je de lijn langs mijn takken naar beneden. De lijn loopt door tot de rand van de telefoon, zodat je ziet dat het pad verdergaat als je scrolt. Je ziet alleen nog niet goed waar een nieuwe tak begint.
 
-Bij de derde vult één tak bijna het hele scherm. Dat is rustig en er is genoeg plek voor namen, maar je ziet niet dat er nog meer takken zijn dan Gamen en De gym.
+Bij de groepjes is elke tak een grote cirkel met de verhalen er als kleine bolletjes omheen. Alle vijf de takken passen zo in één beeld, maar er is weinig plek voor de namen van de verhalen.
 
-Elke schets is dus ergens anders goed in. De groepjes geven het meeste overzicht, de grote tak is het best te lezen en het pad zit daar tussenin. Welke het beste bij mijn verhalen past, wil ik pas bepalen als ik ze met echte titels en kleuren naast elkaar zie.
+Bij de grote tak vult één tak bijna het hele scherm. Dat is rustig en er is genoeg plek voor namen, maar je ziet niet dat er nog meer takken zijn dan Gamen en De gym.
 
-![Mijn schetsen van een pad, groepjes en één grote tak](readme-images/27dec-schetsen.jpg)
+Deze drie werk ik verder uit. Per schets ga ik eerst oplossen wat er nog niet goed aan is.
 
-Dit zijn mijn eigen schetsen.
+![Mijn acht schetsen naast elkaar](readme-images/31dec-acht-schetsen.jpg)
+
 
 ### 26 dec - Onderzoek voor mijn nieuwe netwerk
 
