@@ -28,6 +28,20 @@ Mijn idee is een skill tree, zoals in een game. Ik sta in het midden en daaromhe
 
 ## Learning Log
 
+### 1 jan - Mijn drie prototypes getest
+
+Van het pad, de groepjes en de grote tak is er nu een prototype in Figma waarin je kunt scrollen en op de verhalen kunt tikken. Mijn broertje heeft ze alle drie getest.
+
+Een verhaal openen en weer sluiten vond hij bij alle drie makkelijk. Het pad en de grote tak werkten goed.
+
+De groepjes vond hij rommelig. Alles staat verspreid over het scherm, dus het is lastig om te volgen en je ziet niet goed op welk bolletje je wilt tikken. Heb je er eenmaal een gevonden, dan gaat het openen wel makkelijk.
+
+Hij zei ook dat je op een digital garden niet echt naar iets zoekt. Je weet vooraf niet wat er staat, dus je komt binnen en gaat rondkijken.
+
+Ik ben het met hem eens. Juist omdat je rondkijkt, moet je meteen zien waar je op kunt tikken, en dat is bij de groepjes nu nog lastig.
+
+![De prototypes van het pad, de groepjes en de grote tak](readme-images/1jan-prototypes.jpg)
+
 ### 31 dec - Wireframes van mijn drie schetsen
 
 Van mijn drie schetsen zijn er nu wireframes in Figma. Alles is grijs en de letters zijn overal hetzelfde. Zo kijk ik alleen naar de plek van de dingen en niet naar kleur of stijl. Alle vijf de takken en de echte titels van mijn verhalen staan erin.
