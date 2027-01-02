@@ -28,6 +28,18 @@ Mijn idee is een skill tree, zoals in een game. Ik sta in het midden en daaromhe
 
 ## Learning Log
 
+### 1 jan - Mijn drie ontwerpen in kleur
+
+Van het pad, de groepjes en de grote tak is er ook een ontwerp in kleur in Figma. Die drie zijn vergeleken met de wireframes en aangepast waar iets nog niet klopte.
+
+Bij het pad en de grote tak stond alles al op de goede plek. Alleen de tekst op slot was te klein om op een telefoon goed te lezen, dus die is nu groter.
+
+Bij de groepjes staan Misleiden en Andermans Bril nu verder van de rand. School staat lager, zodat je ziet dat Andermans Bril daarbij hoort en niet bij Hoe ik denk. Scrollen in bed staat op twee regels en raakt de lijn naar Gamen niet meer.
+
+De bolletjes van de groepjes staan nog wel verspreid. Wat mijn broertje daar lastig aan vond is dus nog niet opgelost.
+
+![Het pad, de groepjes en de grote tak in kleur](readme-images/1jan-kleur.jpg)
+
 ### 1 jan - Mijn drie prototypes getest
 
 Van het pad, de groepjes en de grote tak is er nu een prototype in Figma waarin je kunt scrollen en op de verhalen kunt tikken. Mijn broertje heeft ze alle drie getest.
